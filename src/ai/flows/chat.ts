@@ -40,7 +40,10 @@ const chatFlow = ai.defineFlow(
     const llm = ai.model('googleai/gemini-2.0-flash');
 
     const response = await llm.generate({
-      history,
+      history: history.map((msg) => ({
+        role: msg.role,
+        content: msg.content,
+      })),
       prompt: message,
     });
 
