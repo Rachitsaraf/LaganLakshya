@@ -27,12 +27,14 @@ export function ChatClient() {
     if (!input.trim()) return;
 
     const userMessage: Message = { role: 'user', content: input };
-    setMessages((prev) => [...prev, userMessage]);
+    const newMessages = [...messages, userMessage];
+    setMessages(newMessages);
     setInput('');
     setIsLoading(true);
 
     try {
-      const chatHistory: ChatInput['history'] = messages.map(msg => ({
+      // Map messages to the format expected by the chat flow
+      const chatHistory: ChatInput['history'] = newMessages.slice(0, -1).map(msg => ({
         role: msg.role,
         content: [{ text: msg.content }]
       }));
