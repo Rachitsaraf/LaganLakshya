@@ -42,7 +42,7 @@ const chatFlow = ai.defineFlow(
     const response = await llm.generate({
       history: history.map((msg) => ({
         role: msg.role,
-        content: msg.content,
+        content: msg.content.map(c => c.text),
       })),
       prompt: message,
     });
