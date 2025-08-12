@@ -11,6 +11,7 @@ import { Bot, User } from 'lucide-react';
 import { useLanguage } from '@/contexts/language-provider';
 import { chatbotContent } from '@/lib/content';
 
+// Defines the structure for a message in the component's state.
 type Message = {
   role: 'user' | 'model';
   content: string;
@@ -24,8 +25,10 @@ export function ChatClient() {
   const content = chatbotContent[language];
 
   const handleSend = async () => {
+    // Don't send empty messages.
     if (!input.trim()) return;
 
+    // Add the user's message to the chat history.
     const userMessage: Message = { role: 'user', content: input };
     const newMessages = [...messages, userMessage];
     setMessages(newMessages);
@@ -33,22 +36,22 @@ export function ChatClient() {
     setIsLoading(true);
 
     try {
-      // Map messages to the format expected by the chat flow
-      const chatHistory: ChatInput['history'] = newMessages.slice(0, -1).map(msg => ({
-        role: msg.role,
-        content: [{ text: msg.content }]
-      }));
-
+      // The history sent to the backend should not include the latest user message,
+      // as it is sent separately.
+      const chatHistoryForAPI = newMessages.slice(0, -1);
+      
       const result = await chat({
-        history: chatHistory,
+        history: chatHistoryForAPI,
         message: input,
       });
 
+      // Add the model's response to the chat history.
       const modelMessage: Message = { role: 'model', content: result.message };
       setMessages((prev) => [...prev, modelMessage]);
 
     } catch (e) {
       console.error(e);
+      // If there's an error, display a message to the user.
       const errorMessage: Message = { role: 'model', content: 'Sorry, I encountered an error.' };
       setMessages((prev) => [...prev, errorMessage]);
     } finally {
