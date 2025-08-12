@@ -48,19 +48,18 @@ const chatFlow = ai.defineFlow(
     const { history, message } = input;
 
     // We use the Gemini 2.0 Flash model for this chatbot.
-    const llm = ai.model('googleai/gemini-2.0-flash');
+    const model = ai.model('googleai/gemini-2.0-flash');
 
     // The history needs to be mapped to the format expected by the Gemini API.
-    // The Gemini API expects 'content' to be an array of parts, so we wrap the text.
-    const geminiHistory = history.map(msg => ({
+    const llmHistory = history.map(msg => ({
         role: msg.role,
         content: [{text: msg.content}],
     }));
 
     // We generate a response from the model, providing the conversation history
     // and the new user prompt.
-    const response = await llm.generate({
-      history: geminiHistory,
+    const response = await model.generate({
+      history: llmHistory,
       prompt: message,
     });
 
