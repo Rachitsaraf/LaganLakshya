@@ -64,7 +64,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center">
-      <Section id="home" className="bg-card/50">
+      <Section id="home" className="bg-card/50 pt-12 md:pt-20">
         <div className="container mx-auto grid grid-cols-1 items-center gap-12 px-4 text-center md:grid-cols-2 md:text-left">
           <motion.div
             className="space-y-6 md:col-span-2 text-center"
@@ -257,3 +257,4 @@ export default function Home() {
       </Section>
     </div>
   );
+}
