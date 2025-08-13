@@ -67,18 +67,23 @@ export default function Home() {
       <Section id="home" className="bg-card/50">
         <div className="container mx-auto grid grid-cols-1 items-center gap-12 px-4 text-center md:grid-cols-2 md:text-left">
           <motion.div
-            className="space-y-6"
+            className="space-y-6 md:col-span-2 text-center"
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl md:text-6xl lg:text-7xl font-headline">
+            <motion.h1 
+              className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl font-headline"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 1, delay: 0.2 }}
+            >
               {home.hero.title}
-            </h1>
-            <p className="max-w-[600px] text-lg text-muted-foreground md:text-xl">
+            </motion.h1>
+            <p className="max-w-[600px] text-lg text-muted-foreground md:text-xl mx-auto">
               {home.hero.subtitle}
             </p>
-            <div className="flex flex-col gap-4 sm:flex-row justify-center md:justify-start">
+            <div className="flex flex-col gap-4 sm:flex-row justify-center">
               <Button asChild size="lg" className="text-lg">
                 <Link href="#about">
                   {common.learnMore} <ArrowRight className="ml-2 h-5 w-5" />
@@ -90,10 +95,10 @@ export default function Home() {
             </div>
           </motion.div>
           <motion.div
-            className="flex justify-center"
-            initial={{ opacity: 0, x: 50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8 }}
+            className="flex justify-center md:col-span-2 mt-8"
+            initial={{ opacity: 0, y: 50 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.4 }}
           >
             <Image
               src="https://placehold.co/600x400.png"
@@ -252,4 +257,3 @@ export default function Home() {
       </Section>
     </div>
   );
-}
