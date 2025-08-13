@@ -16,9 +16,9 @@ export default function Header() {
   const [isSheetOpen, setIsSheetOpen] = useState(false);
 
   const navItems = [
-    { href: '/', label: content.nav.home },
-    { href: '/about', label: content.nav.about },
-    { href: '/contact', label: content.nav.contact },
+    { href: '#home', label: content.nav.home },
+    { href: '#about', label: content.nav.about },
+    { href: '#contact', label: content.nav.contact },
   ];
 
   const closeSheet = () => setIsSheetOpen(false);
@@ -34,7 +34,7 @@ export default function Header() {
               </span>
             </Link>
         </div>
-        <nav className="hidden gap-6 text-sm font-medium md:flex">
+        <nav className="hidden gap-6 text-sm font-medium md:flex flex-1 justify-center">
           {navItems.map((item) => (
             <Link
               key={item.href}
