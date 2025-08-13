@@ -25,16 +25,16 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-16 max-w-screen-2xl items-center">
+      <div className="container flex h-20 max-w-screen-2xl items-center">
         <div className="flex-1 flex items-center">
             <Link href="/" className="mr-6 flex items-center space-x-2">
-              <MessageSquareHeart className="h-6 w-6 text-primary" />
-              <span className="font-bold sm:inline-block">
+              <MessageSquareHeart className="h-8 w-8 text-primary" />
+              <span className="font-bold text-lg sm:inline-block">
                 {content.appName}
               </span>
             </Link>
         </div>
-        <nav className="hidden gap-6 text-sm font-medium md:flex flex-1 justify-center">
+        <nav className="hidden gap-8 text-lg font-medium md:flex flex-1 justify-center">
           {navItems.map((item) => (
             <Link
               key={item.href}
@@ -58,16 +58,16 @@ export default function Header() {
             <SheetContent side="left">
               <div className="flex flex-col p-6">
                 <Link href="/" className="mb-8 flex items-center space-x-2" onClick={closeSheet}>
-                  <MessageSquareHeart className="h-6 w-6 text-primary" />
-                  <span className="font-bold">{content.appName}</span>
+                  <MessageSquareHeart className="h-8 w-8 text-primary" />
+                  <span className="font-bold text-lg">{content.appName}</span>
                 </Link>
-                <nav className="flex flex-col gap-4">
+                <nav className="flex flex-col gap-6">
                   {navItems.map((item) => (
                     <Link
                       key={item.href}
                       href={item.href}
                       onClick={closeSheet}
-                      className="text-lg font-medium transition-colors hover:text-primary"
+                      className="text-xl font-medium transition-colors hover:text-primary"
                     >
                       {item.label}
                     </Link>

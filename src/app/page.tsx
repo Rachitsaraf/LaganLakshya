@@ -8,18 +8,33 @@ import { useLanguage } from '@/contexts/language-provider';
 import { homeContent, commonContent, aboutContent, contactContent } from '@/lib/content';
 import Image from 'next/image';
 import { ContactForm } from '@/components/contact-form';
+import { motion } from 'framer-motion';
 
 const InfoCard = ({ icon, title, children }: { icon: React.ReactNode, title: string, children: React.ReactNode }) => (
-    <Card className="bg-card/80 backdrop-blur-sm">
+    <Card className="bg-card/80 backdrop-blur-sm shadow-lg hover:shadow-primary/20 transition-shadow duration-300">
       <CardHeader className="flex flex-row items-center gap-4 space-y-0 pb-2">
         {icon}
-        <CardTitle className="font-headline text-2xl">{title}</CardTitle>
+        <CardTitle className="font-headline text-2xl font-semibold">{title}</CardTitle>
       </CardHeader>
       <CardContent>
         {children}
       </CardContent>
     </Card>
 );
+
+const Section = ({ id, children, className }: { id: string, children: React.ReactNode, className?: string }) => (
+  <motion.section
+    id={id}
+    className={cn("w-full py-20 md:py-28", className)}
+    initial={{ opacity: 0, y: 50 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    viewport={{ once: true, amount: 0.2 }}
+    transition={{ duration: 0.6 }}
+  >
+    {children}
+  </motion.section>
+);
+
 
 export default function Home() {
   const { language } = useLanguage();
@@ -30,17 +45,17 @@ export default function Home() {
 
   const features = [
     {
-      icon: <HeartHandshake className="h-10 w-10 text-primary" />,
+      icon: <HeartHandshake className="h-12 w-12 text-primary" />,
       title: home.feature1.title,
       description: home.feature1.description,
     },
     {
-      icon: <BookOpen className="h-10 w-10 text-primary" />,
+      icon: <BookOpen className="h-12 w-12 text-primary" />,
       title: home.feature2.title,
       description: home.feature2.description,
     },
     {
-      icon: <Users className="h-10 w-10 text-primary" />,
+      icon: <Users className="h-12 w-12 text-primary" />,
       title: home.feature3.title,
       description: home.feature3.description,
     },
@@ -48,27 +63,37 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center">
-      <section id="home" className="w-full bg-card py-20 md:py-32">
-        <div className="container mx-auto grid grid-cols-1 items-center gap-8 px-4 text-center md:grid-cols-2 md:text-left">
-          <div className="space-y-6">
-            <h1 className="text-4xl font-bold tracking-tighter text-primary sm:text-5xl md:text-6xl font-headline">
+      <Section id="home" className="bg-card/50">
+        <div className="container mx-auto grid grid-cols-1 items-center gap-12 px-4 text-center md:grid-cols-2 md:text-left">
+          <motion.div
+            className="space-y-6"
+            initial={{ opacity: 0, x: -50 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8 }}
+          >
+            <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl md:text-6xl lg:text-7xl font-headline">
               {home.hero.title}
             </h1>
             <p className="max-w-[600px] text-lg text-muted-foreground md:text-xl">
               {home.hero.subtitle}
             </p>
             <div className="flex flex-col gap-4 sm:flex-row justify-center md:justify-start">
-              <Button asChild size="lg">
+              <Button asChild size="lg" className="text-lg">
                 <Link href="#about">
                   {common.learnMore} <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
-              <Button asChild size="lg" variant="secondary">
+              <Button asChild size="lg" variant="secondary" className="text-lg">
                 <Link href="#contact">{common.contactUs}</Link>
               </Button>
             </div>
-          </div>
-          <div className="flex justify-center">
+          </motion.div>
+          <motion.div
+            className="flex justify-center"
+            initial={{ opacity: 0, x: 50 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8 }}
+          >
             <Image
               src="https://placehold.co/600x400.png"
               alt="Community working together"
@@ -77,68 +102,76 @@ export default function Home() {
               height={400}
               className="rounded-xl shadow-2xl"
             />
-          </div>
+          </motion.div>
         </div>
-      </section>
+      </Section>
 
-      <section id="features" className="w-full py-16 md:py-24">
+      <Section id="features">
         <div className="container mx-auto px-4">
-          <div className="mb-12 text-center">
-            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl font-headline">
+          <div className="mb-16 text-center">
+            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline">
               {home.features.title}
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
+            <p className="mx-auto mt-4 max-w-3xl text-xl text-muted-foreground">
               {home.features.subtitle}
             </p>
           </div>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
             {features.map((feature, index) => (
-              <Card key={index} className="flex flex-col items-center text-center transition-transform duration-300 hover:scale-105 hover:shadow-lg">
-                <CardHeader>
-                  {feature.icon}
-                  <CardTitle className="mt-4">{feature.title}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-muted-foreground">{feature.description}</p>
-                </CardContent>
-              </Card>
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 50 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.3 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+              >
+                <Card className="flex flex-col items-center text-center p-6 h-full transition-transform duration-300 hover:scale-105 hover:shadow-xl hover:shadow-primary/10">
+                  <CardHeader>
+                    {feature.icon}
+                    <CardTitle className="mt-5 text-2xl font-semibold">{feature.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-muted-foreground text-base">{feature.description}</p>
+                  </CardContent>
+                </Card>
+              </motion.div>
             ))}
           </div>
         </div>
-      </section>
+      </Section>
       
-      <section id="about" className="w-full bg-card py-16 md:py-24">
+      <Section id="about" className="bg-card/50">
         <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-12">
+            <div className="text-center mb-16">
                 <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
                 {about.title}
                 </h1>
             </div>
 
-            <div className="space-y-8">
+            <div className="space-y-10">
                 <InfoCard icon={<Target className="h-8 w-8 text-primary" />} title={about.establishment.title}>
-                <p className="text-lg text-muted-foreground">{about.establishment.content}</p>
+                  <p className="text-lg text-muted-foreground">{about.establishment.content}</p>
                 </InfoCard>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <InfoCard icon={<Rocket className="h-8 w-8 text-primary" />} title={about.mission.title}>
-                    <p className="text-lg text-muted-foreground">{about.mission.content}</p>
-                </InfoCard>
-                
-                <InfoCard icon={<Goal className="h-8 w-8 text-primary" />} title={about.vision.title}>
-                    <p className="text-lg text-muted-foreground">{about.vision.content}</p>
-                </InfoCard>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+                  <InfoCard icon={<Rocket className="h-8 w-8 text-primary" />} title={about.mission.title}>
+                      <p className="text-lg text-muted-foreground">{about.mission.content}</p>
+                  </InfoCard>
+                  
+                  <InfoCard icon={<Goal className="h-8 w-8 text-primary" />} title={about.vision.title}>
+                      <p className="text-lg text-muted-foreground">{about.vision.content}</p>
+                  </InfoCard>
                 </div>
 
                 <InfoCard icon={<BadgeCheck className="h-8 w-8 text-primary" />} title={about.objectives.title}>
-                <ul className="space-y-2 text-lg text-muted-foreground list-disc pl-5">
-                    {about.objectives.items.map((item, index) => (
-                    <li key={index}>{item}</li>
-                    ))}
-                </ul>
+                  <ul className="space-y-3 text-lg text-muted-foreground list-disc pl-5">
+                      {about.objectives.items.map((item, index) => (
+                      <li key={index}>{item}</li>
+                      ))}
+                  </ul>
                 </InfoCard>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
                     <InfoCard icon={<Shield className="h-8 w-8 text-green-500" />} title={about.strengths.title}>
                         <p className="text-lg text-muted-foreground">{about.strengths.content}</p>
                     </InfoCard>
@@ -149,24 +182,24 @@ export default function Home() {
                 </div>
             </div>
         </div>
-      </section>
+      </Section>
 
-      <section id="contact" className="w-full py-16 md:py-24">
+      <Section id="contact">
         <div className="container mx-auto max-w-6xl py-12 px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-12">
+            <div className="text-center mb-16">
                 <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
-                {contact.title}
+                  {contact.title}
                 </h1>
                 <p className="mt-4 max-w-2xl mx-auto text-xl text-muted-foreground">
-                {contact.subtitle}
+                  {contact.subtitle}
                 </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
                 <div className="space-y-8">
-                    <Card>
+                    <Card className="p-4 shadow-lg">
                         <CardHeader>
-                            <CardTitle>{contact.form.title}</CardTitle>
+                            <CardTitle className="text-2xl font-semibold">{contact.form.title}</CardTitle>
                         </CardHeader>
                         <CardContent>
                             <ContactForm />
@@ -175,7 +208,7 @@ export default function Home() {
                 </div>
 
                 <div className="space-y-8">
-                    <Card>
+                    <Card className="shadow-lg">
                         <CardContent className="pt-6">
                             <Image 
                                 src="https://placehold.co/600x400.png"
@@ -187,27 +220,27 @@ export default function Home() {
                             />
                         </CardContent>
                     </Card>
-                    <Card>
-                        <CardContent className="pt-6 space-y-4">
+                    <Card className="shadow-lg">
+                        <CardContent className="p-6 space-y-6">
                             <div className="flex items-start gap-4">
-                                <MapPin className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
+                                <MapPin className="h-7 w-7 text-primary mt-1 flex-shrink-0" />
                                 <div>
-                                    <h3 className="font-semibold">{contact.address.title}</h3>
-                                    <p className="text-muted-foreground">{contact.address.line1}<br/>{contact.address.line2}</p>
+                                    <h3 className="font-semibold text-lg">{contact.address.title}</h3>
+                                    <p className="text-muted-foreground text-base">{contact.address.line1}<br/>{contact.address.line2}</p>
                                 </div>
                             </div>
                             <div className="flex items-start gap-4">
-                                <Phone className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
+                                <Phone className="h-7 w-7 text-primary mt-1 flex-shrink-0" />
                                 <div>
-                                    <h3 className="font-semibold">{contact.phone.title}</h3>
-                                    <p className="text-muted-foreground">{contact.phone.number}</p>
+                                    <h3 className="font-semibold text-lg">{contact.phone.title}</h3>
+                                    <p className="text-muted-foreground text-base">{contact.phone.number}</p>
                                 </div>
                             </div>
                             <div className="flex items-start gap-4">
-                                <Mail className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
+                                <Mail className="h-7 w-7 text-primary mt-1 flex-shrink-0" />
                                 <div>
-                                    <h3 className="font-semibold">{contact.email.title}</h3>
-                                    <p className="text-muted-foreground">{contact.email.address}</p>
+                                    <h3 className="font-semibold text-lg">{contact.email.title}</h3>
+                                    <p className="text-muted-foreground text-base">{contact.email.address}</p>
                                 </div>
                             </div>
                         </CardContent>
@@ -215,7 +248,7 @@ export default function Home() {
                 </div>
             </div>
         </div>
-      </section>
+      </Section>
     </div>
   );
 }
