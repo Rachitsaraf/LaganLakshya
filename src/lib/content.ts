@@ -8,9 +8,6 @@ export const commonContent = {
       home: "Home",
       about: "About Us",
       contact: "Contact",
-      translator: "Translator",
-      summarizer: "Summarizer",
-      chatbot: "Chatbot",
     },
   },
   hi: {
@@ -22,9 +19,6 @@ export const commonContent = {
       home: "होम",
       about: "हमारे बारे में",
       contact: "संपर्क",
-      translator: "अनुवादक",
-      summarizer: "संक्षेपक",
-      chatbot: "चैटबॉट",
     },
   },
 };
@@ -196,59 +190,4 @@ export const contactContent = {
       error: "संदेश भेजने में विफल। कृपया बाद में पुन: प्रयास करें।",
     },
   },
-};
-
-export const translatorContent = {
-    en: {
-        title: "Hindi to English Translator",
-        subtitle: "Instantly translate your Hindi text into English using our simple tool.",
-        hindiInputLabel: "Hindi Text",
-        englishOutputLabel: "English Translation",
-        translateButton: "Translate",
-        translating: "Translating...",
-    },
-    hi: {
-        title: "हिंदी से अंग्रेजी अनुवादक",
-        subtitle: "हमारे सरल उपकरण का उपयोग करके अपने हिंदी पाठ का तुरंत अंग्रेजी में अनुवाद करें।",
-        hindiInputLabel: "हिंदी पाठ",
-        englishOutputLabel: "अंग्रेजी अनुवाद",
-        translateButton: "अनुवाद करें",
-        translating: "अनुवाद हो रहा है...",
-    },
-};
-
-export const summarizerContent = {
-  en: {
-    title: "Text Summarizer",
-    subtitle: "Get a concise summary of any long text.",
-    inputLabel: "Text to Summarize",
-    outputLabel: "Summary",
-    summarizeButton: "Summarize",
-    summarizing: "Summarizing...",
-    placeholder: "Paste your text here...",
-  },
-  hi: {
-    title: "पाठ संक्षेपक",
-    subtitle: "किसी भी लंबे पाठ का संक्षिप्त सारांश प्राप्त करें।",
-    inputLabel: "संक्षेप करने के लिए पाठ",
-    outputLabel: "सारांश",
-    summarizeButton: "संक्षेप करें",
-    summarizing: "संक्षेप हो रहा है...",
-    placeholder: "अपना पाठ यहाँ चिपकाएँ...",
-  },
-};
-
-export const chatbotContent = {
-    en: {
-        title: "AI Chatbot",
-        subtitle: "Ask me anything! I'm here to help.",
-        placeholder: "Type your message...",
-        sendButton: "Send",
-    },
-    hi: {
-        title: "एआई चैटबॉट",
-        subtitle: "मुझसे कुछ भी पूछें! मैं यहाँ मदद करने के लिए हूँ।",
-        placeholder: "अपना संदेश टाइप करें...",
-        sendButton: "भेजें",
-    },
 };
