@@ -7,7 +7,7 @@ import Footer from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Lakshya Translator',
+  title: 'LaganLakshya',
   description: 'LaganLakshya Social Welfare Committee Official Website',
 };
 

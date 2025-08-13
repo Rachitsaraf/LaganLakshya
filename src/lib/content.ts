@@ -1,6 +1,6 @@
 export const commonContent = {
   en: {
-    appName: "Lakshya Translator",
+    appName: "LaganLakshya",
     learnMore: "Learn More",
     contactUs: "Contact Us",
     rightsReserved: "All rights reserved",
@@ -11,7 +11,7 @@ export const commonContent = {
     },
   },
   hi: {
-    appName: "लक्ष्य अनुवादक",
+    appName: "लगनलक्ष्य",
     learnMore: " और जानें",
     contactUs: "संपर्क करें",
     rightsReserved: "सभी अधिकार सुरक्षित",
