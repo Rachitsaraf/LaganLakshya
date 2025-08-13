@@ -28,7 +28,7 @@ const InfoCard = ({ icon, title, children }: { icon: React.ReactNode, title: str
 const Section = ({ id, children, className }: { id: string, children: React.ReactNode, className?: string }) => (
   <motion.section
     id={id}
-    className={cn("w-full py-16 md:py-20", className)}
+    className={cn("w-full py-12 md:py-16", className)}
     initial={{ opacity: 0, y: 50 }}
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once: true, amount: 0.2 }}
@@ -67,7 +67,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center">
-      <Section id="home" className="bg-card/50 pt-16 md:pt-24">
+      <Section id="home" className="bg-card/50 pt-12 md:pt-16">
         <div className="container mx-auto grid grid-cols-1 items-center gap-12 px-4 md:grid-cols-2">
           <motion.div
             className="space-y-6 text-center md:text-left"
