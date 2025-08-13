@@ -8,6 +8,7 @@ export const commonContent = {
     nav: {
       home: "Home",
       about: "About Us",
+      faq: "FAQ",
       contact: "Contact",
     },
   },
@@ -19,6 +20,7 @@ export const commonContent = {
     nav: {
       home: "होम",
       about: "हमारे बारे में",
+      faq: "सामान्य प्रश्न",
       contact: "संपर्क",
     },
   },
@@ -137,6 +139,62 @@ export const aboutContent = {
     },
   },
 };
+
+export const faqContent = {
+    en: {
+        title: "Frequently Asked Questions",
+        subtitle: "Find answers to the most common questions about our work and how you can get involved.",
+        questions: [
+            {
+                question: "What is the main purpose of Lagan Lakshya?",
+                answer: "Our main goal is to uplift underprivileged women in Madhya Pradesh by forming self-help groups, providing financial support, and creating livelihood opportunities. We work to improve their skills, confidence, and access to resources so they can earn a living. This helps them break the cycle of poverty and live with dignity."
+            },
+            {
+                question: "How does the organization provide financial assistance to women?",
+                answer: "We provide microfinance services that allow women to borrow small amounts of money to start or expand businesses. This includes easy repayment systems and guidance on how to use the funds effectively. Our aim is to make financial resources accessible and sustainable for women-led initiatives."
+            },
+            {
+                question: "What kind of training or skill development programs do you offer?",
+                answer: "We organize training in livelihood skills like tailoring, handicrafts, and small business management, as well as financial literacy programs. Women also receive guidance in leadership, group management, and decision-making. These programs help them manage their own income sources and improve their quality of life."
+            },
+            {
+                question: "How can someone volunteer or support your initiatives?",
+                answer: "People can support us by volunteering their time, sharing skills, donating funds, or partnering with us in projects. Volunteers can help in training programs, awareness campaigns, and event organization. We welcome individuals, businesses, and organizations to join hands with us in women’s empowerment."
+            },
+            {
+                question: "Do you collaborate with other organizations or government schemes for women’s welfare?",
+                answer: "Yes, we actively work with community-based institutions, self-help group federations, and partner organizations. We also coordinate with government welfare schemes to ensure more women benefit from our services. Collaboration helps us expand our reach, share resources, and achieve greater impact."
+            }
+        ]
+    },
+    hi: {
+        title: "अक्सर पूछे जाने वाले प्रश्न",
+        subtitle: "हमारे काम और आप कैसे शामिल हो सकते हैं, इसके बारे में सबसे आम सवालों के जवाब पाएं।",
+        questions: [
+            {
+                question: "लगन लक्ष्य का मुख्य उद्देश्य क्या है?",
+                answer: "हमारा मुख्य लक्ष्य मध्य प्रदेश में वंचित महिलाओं को स्वयं सहायता समूह बनाकर, वित्तीय सहायता प्रदान करके और आजीविका के अवसर पैदा करके उनका उत्थान करना है। हम उनके कौशल, आत्मविश्वास और संसाधनों तक पहुंच में सुधार करने के लिए काम करते हैं ताकि वे अपनी आजीविका कमा सकें। इससे उन्हें गरीबी के चक्र को तोड़ने और सम्मान के साथ जीने में मदद मिलती है।"
+            },
+            {
+                question: "संगठन महिलाओं को वित्तीय सहायता कैसे प्रदान करता है?",
+                answer: "हम माइक्रोफाइनेंस सेवाएं प्रदान करते हैं जो महिलाओं को व्यवसाय शुरू करने या विस्तार करने के लिए छोटी राशि उधार लेने की अनुमति देती हैं। इसमें आसान पुनर्भुगतान प्रणाली और धन का प्रभावी ढंग से उपयोग करने के तरीके पर मार्गदर्शन शामिल है। हमारा उद्देश्य महिला नेतृत्व वाली पहलों के लिए वित्तीय संसाधनों को सुलभ और टिकाऊ बनाना है।"
+            },
+            {
+                question: "आप किस प्रकार के प्रशिक्षण या कौशल विकास कार्यक्रम प्रदान करते हैं?",
+                answer: "हम सिलाई, हस्तशिल्प और छोटे व्यवसाय प्रबंधन जैसे आजीविका कौशल में प्रशिक्षण के साथ-साथ वित्तीय साक्षरता कार्यक्रम भी आयोजित करते हैं। महिलाओं को नेतृत्व, समूह प्रबंधन और निर्णय लेने में भी मार्गदर्शन प्राप्त होता है। ये कार्यक्रम उन्हें अपने आय स्रोतों का प्रबंधन करने और उनके जीवन की गुणवत्ता में सुधार करने में मदद करते हैं।"
+            },
+            {
+                question: "कोई आपकी पहलों में स्वेच्छा से कैसे भाग ले सकता है या समर्थन कैसे कर सकता है?",
+                answer: "लोग स्वेच्छा से अपना समय देकर, कौशल साझा करके, धन दान करके या परियोजनाओं में हमारे साथ साझेदारी करके हमारा समर्थन कर सकते हैं। स्वयंसेवक प्रशिक्षण कार्यक्रमों, जागरूकता अभियानों और कार्यक्रम संगठन में मदद कर सकते हैं। हम व्यक्तियों, व्यवसायों और संगठनों का महिला सशक्तिकरण में हमारे साथ हाथ मिलाने के लिए स्वागत करते हैं।"
+            },
+            {
+                question: "क्या आप महिलाओं के कल्याण के लिए अन्य संगठनों या सरकारी योजनाओं के साथ सहयोग करते हैं?",
+                answer: "हां, हम समुदाय-आधारित संस्थानों, स्वयं-सहायता समूह संघों और भागीदार संगठनों के साथ सक्रिय रूप से काम करते हैं। हम यह सुनिश्चित करने के लिए सरकारी कल्याण योजनाओं के साथ भी समन्वय करते हैं कि अधिक से अधिक महिलाओं को हमारी सेवाओं से लाभ हो। सहयोग हमें अपनी पहुंच का विस्तार करने, संसाधन साझा करने और अधिक प्रभाव प्राप्त करने में मदद करता है।"
+            }
+        ]
+    }
+};
+
 
 export const contactContent = {
   en: {

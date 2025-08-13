@@ -3,9 +3,10 @@
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ArrowRight, BookOpen, HeartHandshake, Users, Mail, MapPin, Phone, Target, Rocket, Goal, BadgeCheck, Shield } from 'lucide-react';
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
+import { ArrowRight, BookOpen, HeartHandshake, Users, Mail, MapPin, Phone, Target, Rocket, Goal, BadgeCheck, Shield, HelpCircle } from 'lucide-react';
 import { useLanguage } from '@/contexts/language-provider';
-import { homeContent, commonContent, aboutContent, contactContent } from '@/lib/content';
+import { homeContent, commonContent, aboutContent, contactContent, faqContent } from '@/lib/content';
 import Image from 'next/image';
 import { ContactForm } from '@/components/contact-form';
 import { motion } from 'framer-motion';
@@ -43,6 +44,7 @@ export default function Home() {
   const common = commonContent[language];
   const about = aboutContent[language];
   const contact = contactContent[language];
+  const faq = faqContent[language];
 
   const features = [
     {
@@ -189,8 +191,31 @@ export default function Home() {
             </div>
         </div>
       </Section>
+      
+      <Section id="faq">
+        <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-16">
+                <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
+                    {faq.title}
+                </h1>
+                <p className="mt-4 max-w-2xl mx-auto text-xl text-muted-foreground">
+                    {faq.subtitle}
+                </p>
+            </div>
+            <Accordion type="single" collapsible className="w-full">
+                {faq.questions.map((item, index) => (
+                    <AccordionItem value={`item-${index}`} key={index}>
+                        <AccordionTrigger className="text-lg text-left">{item.question}</AccordionTrigger>
+                        <AccordionContent className="text-base text-muted-foreground">
+                            {item.answer}
+                        </AccordionContent>
+                    </AccordionItem>
+                ))}
+            </Accordion>
+        </div>
+      </Section>
 
-      <Section id="contact">
+      <Section id="contact" className="bg-card/50">
         <div className="container mx-auto max-w-6xl py-12 px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
                 <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
