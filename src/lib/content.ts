@@ -164,6 +164,18 @@ export const faqContent = {
             {
                 question: "Do you collaborate with other organizations or government schemes for women’s welfare?",
                 answer: "Yes, we actively work with community-based institutions, self-help group federations, and partner organizations. We also coordinate with government welfare schemes to ensure more women benefit from our services. Collaboration helps us expand our reach, share resources, and achieve greater impact."
+            },
+            {
+                question: "Do you offer LIC policies?",
+                answer: "Yes, we provide LIC Micro Premium Centre services including health insurance. Our LIC Micro Insurance policies start from ₹10,000 and go up to ₹2,00,000, catering to different financial capacities."
+            },
+            {
+                question: "What interest rates does the Sanstha offer on FDR?",
+                answer: "We offer competitive interest rates on Fixed Deposit Receipts (FDR), ranging from a minimum of 8% to as high as 13%, depending on the terms and conditions."
+            },
+            {
+                question: "How much loan can a person take and what is the interest?",
+                answer: "We provide loans up to 5 times the amount of your savings, with minimal interest rates. This ensures members have enough capital for their needs while keeping repayment manageable."
             }
         ]
     },
@@ -190,6 +202,18 @@ export const faqContent = {
             {
                 question: "क्या आप महिलाओं के कल्याण के लिए अन्य संगठनों या सरकारी योजनाओं के साथ सहयोग करते हैं?",
                 answer: "हां, हम समुदाय-आधारित संस्थानों, स्वयं-सहायता समूह संघों और भागीदार संगठनों के साथ सक्रिय रूप से काम करते हैं। हम यह सुनिश्चित करने के लिए सरकारी कल्याण योजनाओं के साथ भी समन्वय करते हैं कि अधिक से अधिक महिलाओं को हमारी सेवाओं से लाभ हो। सहयोग हमें अपनी पहुंच का विस्तार करने, संसाधन साझा करने और अधिक प्रभाव प्राप्त करने में मदद करता है।"
+            },
+            {
+                question: "क्या आप एलआईसी पॉलिसियां प्रदान करते हैं?",
+                answer: "हाँ, हम स्वास्थ्य बीमा सहित एलआईसी माइक्रो प्रीमियम सेंटर सेवाएं प्रदान करते हैं। हमारी एलआईसी माइक्रो बीमा पॉलिसियां ₹10,000 से शुरू होकर ₹2,00,000 तक जाती हैं, जो विभिन्न वित्तीय क्षमताओं को पूरा करती हैं।"
+            },
+            {
+                question: "संस्था एफडीआर पर क्या ब्याज दरें प्रदान करती है?",
+                answer: "हम फिक्स्ड डिपॉजिट रिसिप्ट्स (एफडीआर) पर प्रतिस्पर्धी ब्याज दरें प्रदान करते हैं, जो नियमों और शर्तों के आधार पर न्यूनतम 8% से लेकर 13% तक होती हैं।"
+            },
+            {
+                question: "एक व्यक्ति कितना ऋण ले सकता है और ब्याज क्या है?",
+                answer: "हम आपकी बचत की राशि का 5 गुना तक ऋण प्रदान करते हैं, न्यूनतम ब्याज दरों के साथ। यह सुनिश्चित करता है कि सदस्यों के पास उनकी जरूरतों के लिए पर्याप्त पूंजी हो, जबकि पुनर्भुगतान प्रबंधनीय बना रहे।"
             }
         ]
     }

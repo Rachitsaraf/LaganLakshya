@@ -75,7 +75,7 @@ export default function Home() {
             transition={{ duration: 0.8 }}
           >
             <motion.h1 
-              className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl font-headline"
+              className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl font-headline"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 0.2 }}
@@ -205,8 +205,8 @@ export default function Home() {
             <Accordion type="single" collapsible className="w-full">
                 {faq.questions.map((item, index) => (
                     <AccordionItem value={`item-${index}`} key={index}>
-                        <AccordionTrigger className="text-lg text-left">{item.question}</AccordionTrigger>
-                        <AccordionContent className="text-base text-muted-foreground">
+                        <AccordionTrigger className="text-lg text-left">{`${index + 1}. ${item.question}`}</AccordionTrigger>
+                        <AccordionContent className="text-base text-muted-foreground pl-6">
                             {item.answer}
                         </AccordionContent>
                     </AccordionItem>
