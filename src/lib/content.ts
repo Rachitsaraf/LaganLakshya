@@ -30,7 +30,7 @@ export const homeContent = {
   en: {
     hero: {
       title: "LaganLakshya Social Welfare Committee",
-      subtitle: "Lagan Lakshya works to empower underprivileged women in Madhya Pradesh by forming self-help groups, offering microfinance, promoting financial literacy, and creating livelihood opportunities. They focus on skill development, education, environmental awareness, and community growth, helping women become self-reliant and break the cycle of poverty.",
+      subtitle: "Lagan Lakshya works to empower underprivileged women in Madhya Pradesh by forming self-help groups, offering microfinance, promoting financial literacy, and creating livelihood opportunities.",
     },
     features: {
       title: "Our Core Activities",
@@ -52,7 +52,7 @@ export const homeContent = {
   hi: {
     hero: {
       title: "लगन लक्ष्य सामाजिक कल्याण समिति",
-      subtitle: "लगन लक्ष्य मध्य प्रदेश में वंचित महिलाओं को स्वयं सहायता समूह बनाकर, माइक्रोफाइनेंस की पेशकश करके, वित्तीय साक्षरता को बढ़ावा देकर और आजीविका के अवसर पैदा करके सशक्त बनाने के लिए काम करता है। वे कौशल विकास, शिक्षा, पर्यावरण जागरूकता और सामुदायिक विकास पर ध्यान केंद्रित करते हैं, जिससे महिलाओं को आत्मनिर्भर बनने और गरीबी के चक्र को तोड़ने में मदद मिलती है।",
+      subtitle: "लगन लक्ष्य मध्य प्रदेश में वंचित महिलाओं को स्वयं सहायता समूह बनाकर, माइक्रोफाइनेंस की पेशकश करके, वित्तीय साक्षरता को बढ़ावा देकर और आजीविका के अवसर पैदा करके सशक्त बनाने के लिए काम करता है।",
     },
     features: {
       title: "हमारी मुख्य गतिविधियाँ",
