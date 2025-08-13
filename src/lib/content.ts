@@ -1,3 +1,4 @@
+
 export const commonContent = {
   en: {
     appName: "LaganLakshya",
@@ -143,8 +144,8 @@ export const contactContent = {
     subtitle: "We'd love to hear from you. Whether you have a question, a suggestion, or want to get involved, please reach out.",
     address: {
       title: "Office Address",
-      line1: "Lagan Lakshya Sakshya",
-      line2: "105, Kamla Keshav Nagar, Near Kushwah Nagar, Indore, Madhya Pradesh 402015",
+      line1: "105, Kamla Keshav Nagar, Near Kushwah Nagar, Indore, Madhya Pradesh 402015",
+      line2: "",
     },
     phone: {
       title: "Mobile",
@@ -169,8 +170,8 @@ export const contactContent = {
     subtitle: "हमें आपसे सुनना अच्छा लगेगा। चाहे आपका कोई प्रश्न हो, कोई सुझाव हो, या आप शामिल होना चाहते हों, कृपया संपर्क करें।",
     address: {
       title: "कार्यालय का पता",
-      line1: "लगन लक्ष्य साक्ष्य",
-      line2: "105, कमला केशव नगर, कुशवाह नगर के पास, इंदौर, मध्य प्रदेश 402015",
+      line1: "105, कमला केशव नगर, कुशवाह नगर के पास, इंदौर, मध्य प्रदेश 402015",
+      line2: "",
     },
     phone: {
       title: "मोबाइल",
