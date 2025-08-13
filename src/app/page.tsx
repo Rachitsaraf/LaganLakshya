@@ -11,6 +11,7 @@ import Image from 'next/image';
 import { ContactForm } from '@/components/contact-form';
 import { motion } from 'framer-motion';
 import { cn } from '@/lib/utils';
+import { Separator } from '@/components/ui/separator';
 
 const InfoCard = ({ icon, title, children }: { icon: React.ReactNode, title: string, children: React.ReactNode }) => (
     <Card className="bg-card/80 backdrop-blur-sm shadow-lg hover:shadow-primary/20 transition-shadow duration-300">
@@ -146,6 +147,7 @@ export default function Home() {
             ))}
           </div>
         </div>
+        <Separator className="my-8 container" />
       </Section>
       
       <Section id="about" className="bg-card/50">
@@ -190,6 +192,7 @@ export default function Home() {
                 </div>
             </div>
         </div>
+        <Separator className="my-8 container" />
       </Section>
       
       <Section id="faq">
@@ -213,6 +216,7 @@ export default function Home() {
                 ))}
             </Accordion>
         </div>
+        <Separator className="my-8 container" />
       </Section>
 
       <Section id="contact" className="bg-card/50">
