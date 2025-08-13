@@ -147,7 +147,7 @@ export default function Home() {
             ))}
           </div>
         </div>
-        <Separator className="mt-16 container" />
+        <Separator className="mt-16" />
       </Section>
       
       <Section id="about" className="bg-card/50">
@@ -192,7 +192,7 @@ export default function Home() {
                 </div>
             </div>
         </div>
-        <Separator className="mt-16 container" />
+        <Separator className="mt-16" />
       </Section>
       
       <Section id="faq">
@@ -216,7 +216,7 @@ export default function Home() {
                 ))}
             </Accordion>
         </div>
-        <Separator className="mt-16 container" />
+        <Separator className="mt-16" />
       </Section>
 
       <Section id="contact" className="bg-card/50">
