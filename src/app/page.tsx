@@ -28,7 +28,7 @@ const InfoCard = ({ icon, title, children }: { icon: React.ReactNode, title: str
 const Section = ({ id, children, className }: { id: string, children: React.ReactNode, className?: string }) => (
   <motion.section
     id={id}
-    className={cn("w-full py-20 md:py-28", className)}
+    className={cn("w-full py-16 md:py-20", className)}
     initial={{ opacity: 0, y: 50 }}
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once: true, amount: 0.2 }}
@@ -67,26 +67,26 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center">
-      <Section id="home" className="bg-card/50 pt-12 md:pt-20">
-        <div className="container mx-auto grid grid-cols-1 items-center gap-12 px-4 text-center md:grid-cols-2 md:text-left">
+      <Section id="home" className="bg-card/50 pt-16 md:pt-24">
+        <div className="container mx-auto grid grid-cols-1 items-center gap-12 px-4 md:grid-cols-2">
           <motion.div
-            className="space-y-6 md:col-span-2 text-center"
+            className="space-y-6 text-center md:text-left"
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
           >
             <motion.h1 
-              className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl font-headline"
+              className="text-4xl font-bold tracking-tight text-black dark:text-white sm:text-5xl md:text-6xl lg:text-7xl font-headline"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 0.2 }}
             >
               {home.hero.title}
             </motion.h1>
-            <p className="max-w-[600px] text-lg text-muted-foreground md:text-xl mx-auto">
+            <p className="max-w-[600px] text-lg text-muted-foreground md:text-xl mx-auto md:mx-0">
               {home.hero.subtitle}
             </p>
-            <div className="flex flex-col gap-4 sm:flex-row justify-center">
+            <div className="flex flex-col gap-4 sm:flex-row justify-center md:justify-start">
               <Button asChild size="lg" className="text-lg">
                 <Link href="#about">
                   {common.learnMore} <ArrowRight className="ml-2 h-5 w-5" />
@@ -98,7 +98,7 @@ export default function Home() {
             </div>
           </motion.div>
           <motion.div
-            className="flex justify-center md:col-span-2 mt-8"
+            className="flex justify-center"
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
@@ -117,7 +117,7 @@ export default function Home() {
 
       <Section id="features">
         <div className="container mx-auto px-4">
-          <div className="mb-16 text-center">
+          <div className="mb-12 text-center">
             <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline">
               {home.features.title}
             </h2>
@@ -147,12 +147,12 @@ export default function Home() {
             ))}
           </div>
         </div>
-        <Separator className="my-8 container" />
+        <Separator className="mt-16 container" />
       </Section>
       
       <Section id="about" className="bg-card/50">
         <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-16">
+            <div className="text-center mb-12">
                 <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
                 {about.title}
                 </h1>
@@ -192,12 +192,12 @@ export default function Home() {
                 </div>
             </div>
         </div>
-        <Separator className="my-8 container" />
+        <Separator className="mt-16 container" />
       </Section>
       
       <Section id="faq">
         <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-16">
+            <div className="text-center mb-12">
                 <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
                     {faq.title}
                 </h1>
@@ -216,12 +216,12 @@ export default function Home() {
                 ))}
             </Accordion>
         </div>
-        <Separator className="my-8 container" />
+        <Separator className="mt-16 container" />
       </Section>
 
       <Section id="contact" className="bg-card/50">
         <div className="container mx-auto max-w-6xl py-12 px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-16">
+            <div className="text-center mb-12">
                 <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
                   {contact.title}
                 </h1>
@@ -287,3 +287,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
