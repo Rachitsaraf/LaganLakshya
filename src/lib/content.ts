@@ -142,17 +142,17 @@ export const contactContent = {
     title: "Get In Touch",
     subtitle: "We'd love to hear from you. Whether you have a question, a suggestion, or want to get involved, please reach out.",
     address: {
-      title: "Our Address",
-      line1: "LaganLakshya Social Welfare Committee",
-      line2: "123 Social Welfare Avenue, Community City, 456789",
+      title: "Office Address",
+      line1: "Lagan Lakshya Sakshya",
+      line2: "105, Kamla Keshav Nagar, Near Kushwah Nagar, Indore, Madhya Pradesh 402015",
     },
     phone: {
-      title: "Phone",
-      number: "+91 123 456 7890",
+      title: "Mobile",
+      number: "+91 7771001741, +91 9826065409",
     },
     email: {
       title: "Email",
-      address: "contact@laganlakshya.org",
+      address: "laganlakshya@gmail.com",
     },
     form: {
       title: "Send us a Message",
@@ -168,17 +168,17 @@ export const contactContent = {
     title: "संपर्क में रहें",
     subtitle: "हमें आपसे सुनना अच्छा लगेगा। चाहे आपका कोई प्रश्न हो, कोई सुझाव हो, या आप शामिल होना चाहते हों, कृपया संपर्क करें।",
     address: {
-      title: "हमारा पता",
-      line1: "लगन लक्ष्य सामाजिक कल्याण समिति",
-      line2: "123 सामाजिक कल्याण एवेन्यू, सामुदायिक शहर, 456789",
+      title: "कार्यालय का पता",
+      line1: "लगन लक्ष्य साक्ष्य",
+      line2: "105, कमला केशव नगर, कुशवाह नगर के पास, इंदौर, मध्य प्रदेश 402015",
     },
     phone: {
-      title: "फ़ोन",
-      number: "+91 123 456 7890",
+      title: "मोबाइल",
+      number: "+91 7771001741, +91 9826065409",
     },
     email: {
       title: "ईमेल",
-      address: "contact@laganlakshya.org",
+      address: "laganlakshya@gmail.com",
     },
     form: {
       title: "हमें एक संदेश भेजें",
