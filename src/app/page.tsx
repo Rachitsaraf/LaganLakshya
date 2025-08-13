@@ -9,6 +9,7 @@ import { homeContent, commonContent, aboutContent, contactContent } from '@/lib/
 import Image from 'next/image';
 import { ContactForm } from '@/components/contact-form';
 import { motion } from 'framer-motion';
+import { cn } from '@/lib/utils';
 
 const InfoCard = ({ icon, title, children }: { icon: React.ReactNode, title: string, children: React.ReactNode }) => (
     <Card className="bg-card/80 backdrop-blur-sm shadow-lg hover:shadow-primary/20 transition-shadow duration-300">
