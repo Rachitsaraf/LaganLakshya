@@ -28,7 +28,7 @@ export const homeContent = {
   en: {
     hero: {
       title: "LaganLakshya Social Welfare Committee",
-      subtitle: "Lagan Lakshya Social Welfare Society and Lagan Lakshya Saksh Sahakari Sanstha Maryadit work to empower underprivileged women in Madhya Pradesh indore by forming and supporting self-help groups, providing microfinance, promoting financial literacy, and creating livelihood opportunities. They focus on skill development, business support, and resource accessibility, enabling women to achieve self-reliance and break free from poverty with dignity. Alongside economic empowerment, they also promote education, environmental conservation, community development, and networking among women’s groups, while conducting research and preparing learning materials to strengthen women-led institutions for long-term growth and sustainability.",
+      subtitle: "Lagan Lakshya works to empower underprivileged women in Madhya Pradesh by forming self-help groups, offering microfinance, promoting financial literacy, and creating livelihood opportunities. They focus on skill development, education, environmental awareness, and community growth, helping women become self-reliant and break the cycle of poverty.",
     },
     features: {
       title: "Our Core Activities",
@@ -50,7 +50,7 @@ export const homeContent = {
   hi: {
     hero: {
       title: "लगन लक्ष्य सामाजिक कल्याण समिति",
-      subtitle: "लगन लक्ष्य सोशल वेलफेयर सोसाइटी और लगन लक्ष्य सक्षम सहकारी संस्था मर्यादित, स्वयं सहायता समूहों का गठन और समर्थन करके, माइक्रोफाइनेंस प्रदान करके, वित्तीय साक्षरता को बढ़ावा देकर और आजीविका के अवसर पैदा करके मध्य प्रदेश इंदौर में वंचित महिलाओं को सशक्त बनाने के लिए काम करती है। वे कौशल विकास, व्यावसायिक सहायता और संसाधन पहुंच पर ध्यान केंद्रित करते हैं, जिससे महिलाएं आत्मनिर्भरता प्राप्त कर सकती हैं और सम्मान के साथ गरीबी से मुक्त हो सकती हैं। आर्थिक सशक्तिकरण के साथ-साथ, वे शिक्षा, पर्यावरण संरक्षण, सामुदायिक विकास और महिला समूहों के बीच नेटवर्किंग को भी बढ़ावा देते हैं, साथ ही दीर्घकालिक विकास और स्थिरता के लिए महिलाओं के नेतृत्व वाले संस्थानों को मजबूत करने के लिए अनुसंधान और शिक्षण सामग्री तैयार करते हैं।",
+      subtitle: "लगन लक्ष्य मध्य प्रदेश में वंचित महिलाओं को स्वयं सहायता समूह बनाकर, माइक्रोफाइनेंस की पेशकश करके, वित्तीय साक्षरता को बढ़ावा देकर और आजीविका के अवसर पैदा करके सशक्त बनाने के लिए काम करता है। वे कौशल विकास, शिक्षा, पर्यावरण जागरूकता और सामुदायिक विकास पर ध्यान केंद्रित करते हैं, जिससे महिलाओं को आत्मनिर्भर बनने और गरीबी के चक्र को तोड़ने में मदद मिलती है।",
     },
     features: {
       title: "हमारी मुख्य गतिविधियाँ",
