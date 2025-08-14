@@ -10,7 +10,6 @@ import { homeContent, commonContent, aboutContent, contactContent, faqContent } 
 import Image from 'next/image';
 import { ContactForm } from '@/components/contact-form';
 import { motion } from 'framer-motion';
-import { cn } from '@/lib/utils';
 import { Separator } from '@/components/ui/separator';
 
 const InfoCard = ({ icon, title, children }: { icon: React.ReactNode, title: string, children: React.ReactNode }) => (
@@ -28,7 +27,7 @@ const InfoCard = ({ icon, title, children }: { icon: React.ReactNode, title: str
 const Section = ({ id, children, className }: { id: string, children: React.ReactNode, className?: string }) => (
   <motion.section
     id={id}
-    className={cn("w-full py-12 md:py-16", className)}
+    className={`w-full py-12 md:py-16 ${className}`}
     initial={{ opacity: 0, y: 50 }}
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once: true, amount: 0.2 }}
@@ -147,8 +146,8 @@ export default function Home() {
             ))}
           </div>
         </div>
-        <Separator className="mt-16" />
       </Section>
+      <Separator className="w-full" />
       
       <Section id="about" className="bg-card/50">
         <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
@@ -192,32 +191,8 @@ export default function Home() {
                 </div>
             </div>
         </div>
-        <Separator className="mt-16" />
       </Section>
-      
-      <Section id="faq">
-        <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-12">
-                <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
-                    {faq.title}
-                </h1>
-                <p className="mt-4 max-w-2xl mx-auto text-xl text-muted-foreground">
-                    {faq.subtitle}
-                </p>
-            </div>
-            <Accordion type="single" collapsible className="w-full">
-                {faq.questions.map((item, index) => (
-                    <AccordionItem value={`item-${index}`} key={index}>
-                        <AccordionTrigger className="text-lg text-left">{`${index + 1}. ${item.question}`}</AccordionTrigger>
-                        <AccordionContent className="text-base text-muted-foreground pl-6">
-                            {item.answer}
-                        </AccordionContent>
-                    </AccordionItem>
-                ))}
-            </Accordion>
-        </div>
-        <Separator className="mt-16" />
-      </Section>
+      <Separator className="w-full" />
 
       <Section id="contact" className="bg-card/50">
         <div className="container mx-auto max-w-6xl py-12 px-4 sm:px-6 lg:px-8">
@@ -284,8 +259,30 @@ export default function Home() {
             </div>
         </div>
       </Section>
+      <Separator className="w-full" />
+      
+      <Section id="faq">
+        <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-12">
+                <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
+                    {faq.title}
+                </h1>
+                <p className="mt-4 max-w-2xl mx-auto text-xl text-muted-foreground">
+                    {faq.subtitle}
+                </p>
+            </div>
+            <Accordion type="single" collapsible className="w-full">
+                {faq.questions.map((item, index) => (
+                    <AccordionItem value={`item-${index}`} key={index}>
+                        <AccordionTrigger className="text-lg text-left">{`${index + 1}. ${item.question}`}</AccordionTrigger>
+                        <AccordionContent className="text-base text-muted-foreground pl-6">
+                            {item.answer}
+                        </AccordionContent>
+                    </AccordionItem>
+                ))}
+            </Accordion>
+        </div>
+      </Section>
     </div>
   );
 }
-
-    
