@@ -270,7 +270,7 @@ export default function Home() {
                         alt="Contact us"
                         data-ai-hint="map location"
                         width={600}
-                        height={400}
+                        height={600}
                         className="rounded-lg w-full"
                     />
                     <Card className="shadow-lg">
