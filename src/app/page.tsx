@@ -252,19 +252,19 @@ export default function Home() {
                 </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
-                <div className="space-y-8">
-                    <Card className="p-4 shadow-lg">
-                        <CardHeader>
+            <div className="grid grid-cols-1 md:grid-cols-5 gap-12 items-start">
+                <div className="md:col-span-3 space-y-8">
+                    <Card className="p-6 shadow-lg">
+                        <CardHeader className="p-0 pb-4">
                             <CardTitle className="text-2xl font-semibold">{contact.form.title}</CardTitle>
                         </CardHeader>
-                        <CardContent>
+                        <CardContent className="p-0">
                             <ContactForm />
                         </CardContent>
                     </Card>
                 </div>
 
-                <div className="space-y-8">
+                <div className="md:col-span-2 space-y-8">
                     <Card className="shadow-lg">
                         <CardContent className="pt-6">
                             <Image 
@@ -332,3 +332,5 @@ export default function Home() {
       </Section>
     </div>
   );
+
+    
