@@ -60,6 +60,9 @@ export function ContactForm() {
       name: '',
       email: '',
       phone: '',
+      age: 0,
+      date: undefined,
+      gender: undefined,
       message: '',
     },
   });
