@@ -11,6 +11,7 @@ import Image from 'next/image';
 import { ContactForm } from '@/components/contact-form';
 import { motion } from 'framer-motion';
 import { Separator } from '@/components/ui/separator';
+import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from '@/components/ui/carousel';
 
 const InfoCard = ({ icon, title, children }: { icon: React.ReactNode, title: string, children: React.ReactNode }) => (
     <Card className="bg-card/80 backdrop-blur-sm shadow-lg hover:shadow-primary/20 transition-shadow duration-300">
@@ -150,7 +151,7 @@ export default function Home() {
       <Separator />
 
       <Section id="campaigns" className="bg-card/50">
-        <div className="container mx-auto px-4">
+        <div className="container mx-auto px-4 flex flex-col items-center">
           <div className="mb-12 text-center">
             <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline">
               {home.campaigns.title}
@@ -159,28 +160,36 @@ export default function Home() {
               {home.campaigns.subtitle}
             </p>
           </div>
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
-            {home.campaigns.items.map((item, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 50 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.3 }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-              >
-                <Card className="overflow-hidden h-full transition-shadow duration-300 hover:shadow-xl hover:shadow-primary/10">
-                    <Image
-                        src={item.imageUrl}
-                        alt={item.title}
-                        data-ai-hint="social campaign event"
-                        width={400}
-                        height={300}
-                        className="w-full object-cover"
-                    />
-                </Card>
-              </motion.div>
-            ))}
-          </div>
+          <Carousel
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            className="w-full max-w-sm sm:max-w-xl md:max-w-3xl lg:max-w-5xl"
+          >
+            <CarouselContent>
+              {home.campaigns.items.map((item, index) => (
+                <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                  <div className="p-1">
+                    <Card className="overflow-hidden">
+                      <CardContent className="flex aspect-[4/3] items-center justify-center p-0">
+                        <Image
+                          src={item.imageUrl}
+                          alt={item.title}
+                          data-ai-hint="social campaign event"
+                          width={400}
+                          height={300}
+                          className="w-full h-full object-cover"
+                        />
+                      </CardContent>
+                    </Card>
+                  </div>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <CarouselPrevious />
+            <CarouselNext />
+          </Carousel>
         </div>
       </Section>
       <Separator />
