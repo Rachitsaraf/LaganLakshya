@@ -4,6 +4,7 @@
 import { z } from 'zod';
 import { db } from '@/lib/firebase';
 import { collection, addDoc } from 'firebase/firestore';
+import { processContactRequest } from '@/ai/flows/contact-flow';
 
 const contactFormSchema = z.object({
   name: z.string().min(2, 'Name must be at least 2 characters.'),
@@ -36,10 +37,8 @@ export async function submitContactForm(formData: FormData) {
   }
 
   try {
-    await addDoc(collection(db, 'contactSubmissions'), {
-      ...validationResult.data,
-      submittedAt: new Date(),
-    });
+    // Call the Genkit flow
+    await processContactRequest(validationResult.data);
     
     return { success: true };
   } catch (error) {
