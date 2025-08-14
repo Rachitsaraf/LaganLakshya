@@ -8,6 +8,7 @@ export const commonContent = {
     nav: {
       home: "Home",
       about: "About Us",
+      campaigns: "Campaigns",
       faq: "FAQ",
       contact: "Contact",
     },
@@ -20,6 +21,7 @@ export const commonContent = {
     nav: {
       home: "होम",
       about: "हमारे बारे में",
+      campaigns: "अभियान",
       faq: "सामान्य प्रश्न",
       contact: "संपर्क",
     },
@@ -48,6 +50,16 @@ export const homeContent = {
       title: "Social Awareness",
       description: "Running campaigns to raise awareness about critical social issues and drive positive change.",
     },
+    campaigns: {
+        title: "Our Campaigns",
+        subtitle: "Explore our recent initiatives and see the impact we're making together.",
+        items: [
+            { title: "Women Empowerment Drive", description: "A campaign focused on skill development and financial independence for women." },
+            { title: "Child Education Initiative", description: "Providing free books and classes to children in rural areas." },
+            { title: "Health & Sanitation Program", description: "Organizing health camps and promoting hygiene awareness." },
+            { title: "Environmental Action Day", description: "A community-driven effort to plant trees and clean local spaces." },
+        ]
+    }
   },
   hi: {
     hero: {
@@ -70,6 +82,16 @@ export const homeContent = {
       title: "सामाजिक जागरूकता",
       description: "महत्वपूर्ण सामाजिक मुद्दों के बारे में जागरूकता बढ़ाने और सकारात्मक बदलाव लाने के लिए अभियान चलाना।",
     },
+    campaigns: {
+        title: "हमारे अभियान",
+        subtitle: "हमारी हालिया पहलों को देखें और देखें कि हम मिलकर क्या प्रभाव डाल रहे हैं।",
+        items: [
+            { title: "महिला सशक्तिकरण अभियान", description: "महिलाओं के लिए कौशल विकास और वित्तीय स्वतंत्रता पर केंद्रित एक अभियान।" },
+            { title: "बाल शिक्षा पहल", description: "ग्रामीण क्षेत्रों में बच्चों को मुफ्त किताबें और कक्षाएं प्रदान करना।" },
+            { title: "स्वास्थ्य और स्वच्छता कार्यक्रम", description: "स्वास्थ्य शिविरों का आयोजन और स्वच्छता जागरूकता को बढ़ावा देना।" },
+            { title: "पर्यावरण कार्रवाई दिवस", description: "पेड़ लगाने और स्थानीय स्थानों को साफ करने के लिए एक समुदाय-संचालित प्रयास।" },
+        ]
+    }
   },
 };
 

@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowRight, BookOpen, HeartHandshake, Users, Mail, MapPin, Phone, Target, Rocket, Goal, BadgeCheck, Shield, HelpCircle } from 'lucide-react';
+import { ArrowRight, BookOpen, HeartHandshake, Users, Mail, MapPin, Phone, Target, Rocket, Goal, BadgeCheck, Shield, HelpCircle, Megaphone } from 'lucide-react';
 import { useLanguage } from '@/contexts/language-provider';
 import { homeContent, commonContent, aboutContent, contactContent, faqContent } from '@/lib/content';
 import Image from 'next/image';
@@ -147,8 +147,50 @@ export default function Home() {
           </div>
         </div>
       </Section>
-      <Separator className="w-full" />
-      
+      <Separator />
+
+      <Section id="campaigns" className="bg-card/50">
+        <div className="container mx-auto px-4">
+          <div className="mb-12 text-center">
+            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline">
+              {home.campaigns.title}
+            </h2>
+            <p className="mx-auto mt-4 max-w-3xl text-xl text-muted-foreground">
+              {home.campaigns.subtitle}
+            </p>
+          </div>
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+            {home.campaigns.items.map((item, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 50 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.3 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+              >
+                <Card className="overflow-hidden h-full transition-shadow duration-300 hover:shadow-xl hover:shadow-primary/10">
+                    <Image
+                        src={`https://placehold.co/400x300.png`}
+                        alt={item.title}
+                        data-ai-hint="social campaign event"
+                        width={400}
+                        height={300}
+                        className="w-full object-cover"
+                    />
+                    <CardHeader>
+                        <CardTitle className="text-xl font-semibold">{item.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                        <p className="text-muted-foreground text-sm">{item.description}</p>
+                    </CardContent>
+                </Card>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </Section>
+      <Separator />
+
       <Section id="about" className="bg-card/50">
         <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
@@ -192,7 +234,7 @@ export default function Home() {
             </div>
         </div>
       </Section>
-      <Separator className="w-full" />
+      <Separator />
 
       <Section id="contact" className="bg-card/50">
         <div className="container mx-auto max-w-6xl py-12 px-4 sm:px-6 lg:px-8">
@@ -259,7 +301,7 @@ export default function Home() {
             </div>
         </div>
       </Section>
-      <Separator className="w-full" />
+      <Separator />
       
       <Section id="faq">
         <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
