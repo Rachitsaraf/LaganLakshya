@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 body {
-  font-family: 'Lato', sans-serif;
+  font-family: 'PT Sans', sans-serif;
 }
 
 @layer base {
@@ -70,6 +70,6 @@ body {
     @apply bg-background text-foreground;
   }
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'PT Sans', sans-serif;
   }
 }
