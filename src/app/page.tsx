@@ -105,7 +105,7 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 0.4 }}
           >
             <Image
-              src="https://placehold.co/600x400.png"
+              src="/hero/hero-image.jpg"
               alt="Community working together"
               data-ai-hint="community social work"
               width={600}
@@ -332,4 +332,5 @@ export default function Home() {
     </div>
   );
 
+    
     
