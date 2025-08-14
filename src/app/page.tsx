@@ -177,9 +177,6 @@ export default function Home() {
                         height={300}
                         className="w-full object-cover"
                     />
-                    <CardHeader>
-                        <CardTitle className="text-xl font-semibold">{item.title}</CardTitle>
-                    </CardHeader>
                 </Card>
               </motion.div>
             ))}
