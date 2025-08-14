@@ -10,8 +10,6 @@
 
 import { ai } from '@/ai/genkit';
 import { z } from 'zod';
-import { collection, addDoc } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
 import nodemailer from 'nodemailer';
 
 const ContactRequestSchema = z.object({
@@ -31,13 +29,13 @@ async function sendEmailNotification(input: ContactRequest) {
 
     if (!NODEMAILER_HOST || !NODEMAILER_PORT || !NODEMAILER_EMAIL || !NODEMAILER_PASSWORD || !CLIENT_EMAIL) {
         console.error("Email environment variables are not fully set. Skipping email notification.");
-        return;
+        throw new Error("Email environment variables are not configured.");
     }
 
     const transporter = nodemailer.createTransport({
         host: NODEMAILER_HOST,
         port: parseInt(NODEMAILER_PORT, 10),
-        secure: parseInt(NODEMAILER_PORT, 10) === 465, // true for 465, false for other ports
+        secure: parseInt(NODEMAILER_PORT, 10) === 465,
         auth: {
             user: NODEMAILER_EMAIL,
             pass: NODEMAILER_PASSWORD,
@@ -70,27 +68,20 @@ async function sendEmailNotification(input: ContactRequest) {
         console.log('Email sent successfully');
     } catch (error) {
         console.error('Error sending email:', error);
-        // This error will be logged on the server but won't block the user response.
+        throw new Error('Failed to send notification email.');
     }
 }
 
 
 export async function processContactRequest(input: ContactRequest): Promise<{success: boolean, message?: string}> {
   try {
-    // Primary action: Save the submission to Firestore
-    await addDoc(collection(db, 'contactSubmissions'), {
-      ...input,
-      submittedAt: new Date(),
-    });
-
-    // Secondary action: Send email notification without waiting for it to complete
-    sendEmailNotification(input);
-
+    await sendEmailNotification(input);
     return { success: true };
 
   } catch (error) {
-    console.error('Error saving to Firestore:', error);
-    return { success: false, message: 'Failed to save submission.' };
+    console.error('Error processing contact request:', error);
+    const errorMessage = error instanceof Error ? error.message : 'An unexpected error occurred.';
+    return { success: false, message: errorMessage };
   }
 }
 
