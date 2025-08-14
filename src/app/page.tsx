@@ -271,7 +271,7 @@ export default function Home() {
                         data-ai-hint="map location"
                         width={600}
                         height={600}
-                        className="rounded-lg w-full"
+                        className="rounded-lg w-full h-full object-cover"
                     />
                     <Card className="shadow-lg">
                         <CardContent className="p-6 space-y-6">
