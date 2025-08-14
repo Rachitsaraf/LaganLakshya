@@ -68,51 +68,47 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center">
-      <Section id="home" className="bg-card/50 pt-12 md:pt-16">
-        <div className="container mx-auto grid grid-cols-1 items-center gap-12 px-4 md:grid-cols-2">
-          <motion.div
-            className="space-y-6 text-center md:text-left"
-            initial={{ opacity: 0, x: -50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8 }}
-          >
-            <motion.h1 
-              className="text-4xl font-bold tracking-tight text-black dark:text-white sm:text-5xl md:text-6xl lg:text-7xl font-headline"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 1, delay: 0.2 }}
-            >
-              {home.hero.title}
-            </motion.h1>
-            <p className="max-w-[600px] text-lg text-muted-foreground md:text-xl mx-auto md:mx-0">
-              {home.hero.subtitle}
-            </p>
-            <div className="flex flex-col gap-4 sm:flex-row justify-center md:justify-start">
-              <Button asChild size="lg" className="text-lg">
-                <Link href="#about">
-                  {common.learnMore} <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-              </Button>
-              <Button asChild size="lg" variant="secondary" className="text-lg">
-                <Link href="#contact">{common.contactUs}</Link>
-              </Button>
-            </div>
-          </motion.div>
-          <motion.div
-            className="flex justify-center"
-            initial={{ opacity: 0, y: 50 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.4 }}
-          >
+      <Section id="home" className="!p-0">
+        <div className="relative h-[60vh] min-h-[400px] w-full">
             <Image
               src="/hero/hero-image.jpg"
               alt="Community working together"
               data-ai-hint="community social work"
-              width={600}
-              height={400}
-              className="rounded-xl shadow-2xl"
+              fill
+              className="object-cover"
+              priority
             />
-          </motion.div>
+            <div className="absolute inset-0 bg-black/50" />
+            <div className="container absolute inset-0 mx-auto flex flex-col items-center justify-center text-center">
+              <motion.div
+                  className="space-y-6 text-white"
+                  initial={{ opacity: 0, y: 50 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.8 }}
+              >
+                  <motion.h1 
+                      className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl font-headline"
+                      initial={{ opacity: 0, y: 20 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 1, delay: 0.2 }}
+                  >
+                      {home.hero.title}
+                  </motion.h1>
+                  <p className="max-w-[700px] text-lg text-gray-200 md:text-xl">
+                      {home.hero.subtitle}
+                  </p>
+                  <div className="flex flex-col gap-4 sm:flex-row justify-center">
+                      <Button asChild size="lg" className="text-lg">
+                          <Link href="#about">
+                              {common.learnMore} <ArrowRight className="ml-2 h-5 w-5" />
+                          </Link>
+                      </Button>
+                      <Button asChild size="lg" variant="secondary" className="text-lg">
+                          <Link href="#contact">{common.contactUs}</Link>
+                      </Button>
+                  </div>
+              </motion.div>
+            </div>
         </div>
       </Section>
 
@@ -333,4 +329,6 @@ export default function Home() {
   );
 
     
+    
+
     
