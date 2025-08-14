@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Menu, MessageSquareHeart } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { ThemeToggle } from '@/components/theme-toggle';
@@ -31,7 +31,7 @@ export default function Header() {
       <div className="container flex h-20 max-w-screen-2xl items-center">
         <div className="flex-1 flex items-center">
             <Link href="/" className="mr-6 flex items-center space-x-2">
-              <Image src="/icon.png" alt="LaganLakshya Logo" width={32} height={32} className="h-8 w-8" />
+              <Image src="/icon.jpg" alt="LaganLakshya Logo" width={32} height={32} className="h-8 w-8" />
               <span className="font-bold text-lg sm:inline-block">
                 {content.appName}
               </span>
@@ -61,7 +61,7 @@ export default function Header() {
             <SheetContent side="left">
               <div className="flex flex-col p-6">
                 <Link href="/" className="mb-8 flex items-center space-x-2" onClick={closeSheet}>
-                  <Image src="/icon.png" alt="LaganLakshya Logo" width={32} height={32} className="h-8 w-8" />
+                  <Image src="/icon.jpg" alt="LaganLakshya Logo" width={32} height={32} className="h-8 w-8" />
                   <span className="font-bold text-lg">{content.appName}</span>
                 </Link>
                 <nav className="flex flex-col gap-6">
