@@ -265,18 +265,14 @@ export default function Home() {
                 </div>
 
                 <div className="md:col-span-2 space-y-8">
-                    <Card className="shadow-lg">
-                        <CardContent className="pt-6">
-                            <Image 
-                                src="/contact/contact-image.jpg"
-                                alt="Contact us"
-                                data-ai-hint="map location"
-                                width={600}
-                                height={400}
-                                className="rounded-lg w-full"
-                            />
-                        </CardContent>
-                    </Card>
+                    <Image 
+                        src="/contact/contact-image.jpg"
+                        alt="Contact us"
+                        data-ai-hint="map location"
+                        width={600}
+                        height={400}
+                        className="rounded-lg w-full"
+                    />
                     <Card className="shadow-lg">
                         <CardContent className="p-6 space-y-6">
                             <div className="flex items-start gap-4">
@@ -332,5 +328,4 @@ export default function Home() {
       </Section>
     </div>
   );
-
-    
+}
