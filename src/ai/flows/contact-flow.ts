@@ -12,6 +12,7 @@ import { ai } from '@/ai/genkit';
 import { z } from 'zod';
 import { collection, addDoc } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
+import nodemailer from 'nodemailer';
 
 const ContactRequestSchema = z.object({
   name: z.string().describe('The name of the person submitting the form.'),
@@ -42,34 +43,52 @@ const contactFlow = ai.defineFlow(
       submittedAt: new Date(),
     });
 
-    // To send emails, you need to integrate an email service.
-    // Below is an example using Resend.
-    // 1. Sign up for a service like Resend, SendGrid, or Nodemailer.
-    // 2. Get your API key and add it to your environment variables (e.g., in a .env.local file).
-    // 3. Install the necessary package (e.g., `npm install resend`).
-    // 4. Uncomment the code below and fill in the details.
+    // Send email using Nodemailer
+    // First, ensure you have filled out the .env file with your email credentials.
+    const { NODEMAILER_HOST, NODEMAILER_PORT, NODEMAILER_EMAIL, NODEMAILER_PASSWORD, CLIENT_EMAIL } = process.env;
 
-    /*
-    import { Resend } from 'resend';
+    if (!NODEMAILER_HOST || !NODEMAILER_PORT || !NODEMAILER_EMAIL || !NODEMAILER_PASSWORD || !CLIENT_EMAIL) {
+        console.error("Email environment variables are not set. Skipping email notification.");
+        return;
+    }
 
-    const resend = new Resend(process.env.RESEND_API_KEY);
-
-    await resend.emails.send({
-      from: 'onboarding@resend.dev', // This should be a domain you own
-      // VVVVVV  REPLACE THIS WITH YOUR CLIENT'S EMAIL ADDRESS VVVVVV
-      to: 'your-client@example.com', 
-      subject: `New Message from ${input.name}`,
-      html: `<p>You have a new contact form submission:</p>
-             <ul>
-               <li><strong>Name:</strong> ${input.name}</li>
-               <li><strong>Email:</strong> ${input.email}</li>
-               <li><strong>Phone:</strong> ${input.phone}</li>
-               <li><strong>Age:</strong> ${input.age}</li>
-               <li><strong>Gender:</strong> ${input.gender}</li>
-               <li><strong>Date:</strong> ${input.date}</li>
-               <li><strong>Message:</strong> ${input.message}</li>
-             </ul>`,
+    const transporter = nodemailer.createTransport({
+        host: NODEMAILER_HOST,
+        port: parseInt(NODEMAILER_PORT, 10),
+        secure: parseInt(NODEMAILER_PORT, 10) === 465, // true for 465, false for other ports
+        auth: {
+            user: NODEMAILER_EMAIL,
+            pass: NODEMAILER_PASSWORD,
+        },
     });
-    */
+
+    const mailOptions = {
+        from: `"LaganLakshya Website" <${NODEMAILER_EMAIL}>`,
+        to: CLIENT_EMAIL,
+        subject: `New Contact Form Submission from ${input.name}`,
+        html: `
+            <h1>New Contact Form Submission</h1>
+            <p>You have received a new message from your website's contact form.</p>
+            <h2>Submission Details:</h2>
+            <ul>
+                <li><strong>Name:</strong> ${input.name}</li>
+                <li><strong>Email:</strong> ${input.email}</li>
+                <li><strong>Phone:</strong> ${input.phone}</li>
+                <li><strong>Age:</strong> ${input.age}</li>
+                <li><strong>Gender:</strong> ${input.gender}</li>
+                <li><strong>Date:</strong> ${new Date(input.date).toLocaleDateString()}</li>
+            </ul>
+            <h2>Message:</h2>
+            <p>${input.message}</p>
+        `,
+    };
+
+    try {
+        await transporter.sendMail(mailOptions);
+        console.log('Email sent successfully');
+    } catch (error) {
+        console.error('Error sending email:', error);
+        // You might want to handle this error more gracefully
+    }
   }
 );
