@@ -180,9 +180,6 @@ export default function Home() {
                     <CardHeader>
                         <CardTitle className="text-xl font-semibold">{item.title}</CardTitle>
                     </CardHeader>
-                    <CardContent>
-                        <p className="text-muted-foreground text-sm">{item.description}</p>
-                    </CardContent>
                 </Card>
               </motion.div>
             ))}
