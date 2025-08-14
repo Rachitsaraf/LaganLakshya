@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowRight, BookOpen, HeartHandshake, Users, Mail, MapPin, Phone, Target, Rocket, Goal, BadgeCheck, Shield, HelpCircle, Megaphone } from 'lucide-react';
+import { ArrowRight, BookOpen, HeartHandshake, Users, Mail, MapPin, Phone, Target, Rocket, Goal, BadgeCheck, Shield, HelpCircle, Megaphone, HeartPulse } from 'lucide-react';
 import { useLanguage } from '@/contexts/language-provider';
 import { homeContent, commonContent, aboutContent, contactContent, faqContent } from '@/lib/content';
 import Image from 'next/image';
@@ -63,6 +63,11 @@ export default function Home() {
       icon: <Users className="h-12 w-12 text-primary" />,
       title: home.feature3.title,
       description: home.feature3.description,
+    },
+    {
+      icon: <HeartPulse className="h-12 w-12 text-primary" />,
+      title: home.feature4.title,
+      description: home.feature4.description,
     },
   ];
 
@@ -122,7 +127,7 @@ export default function Home() {
               {home.features.subtitle}
             </p>
           </div>
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
             {features.map((feature, index) => (
               <motion.div
                 key={index}

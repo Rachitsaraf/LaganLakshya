@@ -50,6 +50,10 @@ export const homeContent = {
       title: "Social Awareness",
       description: "Running campaigns to raise awareness about critical social issues and drive positive change.",
     },
+    feature4: {
+      title: "Health & Wellness",
+      description: "Organizing health camps, blood donation drives, and promoting wellness practices for a healthier community.",
+    },
     campaigns: {
         title: "Our Campaigns",
         subtitle: "Explore our recent initiatives and see the impact we're making together.",
@@ -85,6 +89,10 @@ export const homeContent = {
     feature3: {
       title: "सामाजिक जागरूकता",
       description: "महत्वपूर्ण सामाजिक मुद्दों के बारे में जागरूकता बढ़ाने और सकारात्मक बदलाव लाने के लिए अभियान चलाना।",
+    },
+    feature4: {
+        title: "स्वास्थ्य और कल्याण",
+        description: "एक स्वस्थ समुदाय के लिए स्वास्थ्य शिविर, रक्तदान अभियान आयोजित करना और कल्याण प्रथाओं को बढ़ावा देना।",
     },
     campaigns: {
         title: "हमारे अभियान",
