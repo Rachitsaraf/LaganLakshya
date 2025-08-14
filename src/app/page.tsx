@@ -142,7 +142,7 @@ export default function Home() {
                     <CardTitle className="mt-5 text-2xl font-semibold">{feature.title}</CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-muted-foreground text-base">{feature.description}</p>
+                    <p className="text-card-foreground text-base">{feature.description}</p>
                   </CardContent>
                 </Card>
               </motion.div>
@@ -206,21 +206,21 @@ export default function Home() {
 
             <div className="space-y-10">
                 <InfoCard icon={<Target className="h-8 w-8 text-primary" />} title={about.establishment.title}>
-                  <p className="text-lg text-muted-foreground">{about.establishment.content}</p>
+                  <p className="text-lg text-card-foreground">{about.establishment.content}</p>
                 </InfoCard>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
                   <InfoCard icon={<Rocket className="h-8 w-8 text-primary" />} title={about.mission.title}>
-                      <p className="text-lg text-muted-foreground">{about.mission.content}</p>
+                      <p className="text-lg text-card-foreground">{about.mission.content}</p>
                   </InfoCard>
                   
                   <InfoCard icon={<Goal className="h-8 w-8 text-primary" />} title={about.vision.title}>
-                      <p className="text-lg text-muted-foreground">{about.vision.content}</p>
+                      <p className="text-lg text-card-foreground">{about.vision.content}</p>
                   </InfoCard>
                 </div>
 
                 <InfoCard icon={<BadgeCheck className="h-8 w-8 text-primary" />} title={about.objectives.title}>
-                  <ul className="space-y-3 text-lg text-muted-foreground list-disc pl-5">
+                  <ul className="space-y-3 text-lg text-card-foreground list-disc pl-5">
                       {about.objectives.items.map((item, index) => (
                       <li key={index}>{item}</li>
                       ))}
@@ -229,11 +229,11 @@ export default function Home() {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
                     <InfoCard icon={<Shield className="h-8 w-8 text-green-500" />} title={about.strengths.title}>
-                        <p className="text-lg text-muted-foreground">{about.strengths.content}</p>
+                        <p className="text-lg text-card-foreground">{about.strengths.content}</p>
                     </InfoCard>
 
                     <InfoCard icon={<Shield className="h-8 w-8 text-red-500" />} title={about.challenges.title}>
-                        <p className="text-lg text-muted-foreground">{about.challenges.content}</p>
+                        <p className="text-lg text-card-foreground">{about.challenges.content}</p>
                     </InfoCard>
                 </div>
             </div>
@@ -337,3 +337,4 @@ export default function Home() {
     
 
     
+
