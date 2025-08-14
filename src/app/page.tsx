@@ -268,7 +268,7 @@ export default function Home() {
                     <Card className="shadow-lg">
                         <CardContent className="pt-6">
                             <Image 
-                                src="https://placehold.co/600x400.png"
+                                src="/contact/contact-image.jpg"
                                 alt="Contact us"
                                 data-ai-hint="map location"
                                 width={600}
