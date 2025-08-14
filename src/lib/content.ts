@@ -9,8 +9,8 @@ export const commonContent = {
       home: "Home",
       about: "About Us",
       campaigns: "Campaigns",
-      faq: "FAQ",
       contact: "Contact",
+      faq: "FAQ",
     },
   },
   hi: {
@@ -22,8 +22,8 @@ export const commonContent = {
       home: "होम",
       about: "हमारे बारे में",
       campaigns: "अभियान",
-      faq: "सामान्य प्रश्न",
       contact: "संपर्क",
+      faq: "सामान्य प्रश्न",
     },
   },
 };
@@ -58,6 +58,10 @@ export const homeContent = {
             { title: "Child Education Initiative", description: "Providing free books and classes to children in rural areas." },
             { title: "Health & Sanitation Program", description: "Organizing health camps and promoting hygiene awareness." },
             { title: "Environmental Action Day", description: "A community-driven effort to plant trees and clean local spaces." },
+            { title: "Digital Literacy for Seniors", description: "Helping the elderly connect with the digital world through guided workshops." },
+            { title: "Youth Sports Festival", description: "Promoting teamwork and healthy lifestyles through community sports events." },
+            { title: "Food Distribution Drive", description: "Providing essential meals to families and individuals in need." },
+            { title: "Cultural Heritage Celebration", description: "An event to celebrate and preserve local traditions, arts, and crafts." },
         ]
     }
   },
@@ -90,6 +94,10 @@ export const homeContent = {
             { title: "बाल शिक्षा पहल", description: "ग्रामीण क्षेत्रों में बच्चों को मुफ्त किताबें और कक्षाएं प्रदान करना।" },
             { title: "स्वास्थ्य और स्वच्छता कार्यक्रम", description: "स्वास्थ्य शिविरों का आयोजन और स्वच्छता जागरूकता को बढ़ावा देना।" },
             { title: "पर्यावरण कार्रवाई दिवस", description: "पेड़ लगाने और स्थानीय स्थानों को साफ करने के लिए एक समुदाय-संचालित प्रयास।" },
+            { title: "वरिष्ठों के लिए डिजिटल साक्षरता", description: "निर्देशित कार्यशालाओं के माध्यम से बुजुर्गों को डिजिटल दुनिया से जुड़ने में मदद करना।" },
+            { title: "युवा खेल महोत्सव", description: "सामुदायिक खेल आयोजनों के माध्यम से टीम वर्क और स्वस्थ जीवन शैली को बढ़ावा देना।" },
+            { title: "खाद्य वितरण अभियान", description: "जरूरतमंद परिवारों और व्यक्तियों को आवश्यक भोजन उपलब्ध कराना।" },
+            { title: "सांस्कृतिक विरासत उत्सव", description: "स्थानीय परंपराओं, कलाओं और शिल्पों का जश्न मनाने और संरक्षित करने के लिए एक कार्यक्रम।" },
         ]
     }
   },
