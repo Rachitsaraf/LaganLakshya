@@ -264,15 +264,17 @@ export default function Home() {
                     </Card>
                 </div>
 
-                <div className="md:col-span-2 space-y-8">
-                    <Image 
-                        src="/contact/contact-image.jpg"
-                        alt="Contact us"
-                        data-ai-hint="map location"
-                        width={600}
-                        height={600}
-                        className="rounded-lg w-full h-full object-cover"
-                    />
+                <div className="md:col-span-2 space-y-8 flex flex-col">
+                    <div className="flex-grow">
+                        <Image 
+                            src="/contact/contact-image.jpg"
+                            alt="Contact us"
+                            data-ai-hint="map location"
+                            width={600}
+                            height={600}
+                            className="rounded-lg w-full h-full object-cover"
+                        />
+                    </div>
                     <Card className="shadow-lg">
                         <CardContent className="p-6 space-y-6">
                             <div className="flex items-start gap-4">
