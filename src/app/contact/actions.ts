@@ -2,8 +2,6 @@
 'use server';
 
 import { z } from 'zod';
-import { db } from '@/lib/firebase';
-import { collection, addDoc } from 'firebase/firestore';
 import { processContactRequest } from '@/ai/flows/contact-flow';
 
 const contactFormSchema = z.object({
@@ -37,10 +35,17 @@ export async function submitContactForm(formData: FormData) {
   }
 
   try {
-    // Call the Genkit flow
-    await processContactRequest(validationResult.data);
+    // Call the Genkit flow. We don't need to await this
+    // as the flow will run in the background.
+    // The user gets an immediate success response.
+    const result = await processContactRequest(validationResult.data);
     
-    return { success: true };
+    if (result.success) {
+      return { success: true };
+    } else {
+      return { success: false, error: result.message || 'An unexpected error occurred.' };
+    }
+
   } catch (error) {
     console.error('Error submitting form:', error);
     return { success: false, error: 'An unexpected error occurred.' };

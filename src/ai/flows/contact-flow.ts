@@ -26,29 +26,11 @@ const ContactRequestSchema = z.object({
 
 export type ContactRequest = z.infer<typeof ContactRequestSchema>;
 
-export async function processContactRequest(input: ContactRequest): Promise<void> {
-  await contactFlow(input);
-}
-
-const contactFlow = ai.defineFlow(
-  {
-    name: 'contactFlow',
-    inputSchema: ContactRequestSchema,
-    outputSchema: z.void(),
-  },
-  async (input) => {
-    // Save the submission to Firestore
-    await addDoc(collection(db, 'contactSubmissions'), {
-      ...input,
-      submittedAt: new Date(),
-    });
-
-    // Send email using Nodemailer
-    // First, ensure you have filled out the .env file with your email credentials.
+async function sendEmailNotification(input: ContactRequest) {
     const { NODEMAILER_HOST, NODEMAILER_PORT, NODEMAILER_EMAIL, NODEMAILER_PASSWORD, CLIENT_EMAIL } = process.env;
 
     if (!NODEMAILER_HOST || !NODEMAILER_PORT || !NODEMAILER_EMAIL || !NODEMAILER_PASSWORD || !CLIENT_EMAIL) {
-        console.error("Email environment variables are not set. Skipping email notification.");
+        console.error("Email environment variables are not fully set. Skipping email notification.");
         return;
     }
 
@@ -88,7 +70,37 @@ const contactFlow = ai.defineFlow(
         console.log('Email sent successfully');
     } catch (error) {
         console.error('Error sending email:', error);
-        // You might want to handle this error more gracefully
+        // This error will be logged on the server but won't block the user response.
     }
+}
+
+
+export async function processContactRequest(input: ContactRequest): Promise<{success: boolean, message?: string}> {
+  try {
+    // Primary action: Save the submission to Firestore
+    await addDoc(collection(db, 'contactSubmissions'), {
+      ...input,
+      submittedAt: new Date(),
+    });
+
+    // Secondary action: Send email notification without waiting for it to complete
+    sendEmailNotification(input);
+
+    return { success: true };
+
+  } catch (error) {
+    console.error('Error saving to Firestore:', error);
+    return { success: false, message: 'Failed to save submission.' };
+  }
+}
+
+const contactFlow = ai.defineFlow(
+  {
+    name: 'contactFlow',
+    inputSchema: ContactRequestSchema,
+    outputSchema: z.object({ success: z.boolean(), message: z.string().optional() }),
+  },
+  async (input) => {
+    return processContactRequest(input);
   }
 );
