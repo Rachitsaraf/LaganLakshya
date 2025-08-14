@@ -170,7 +170,7 @@ export default function Home() {
               >
                 <Card className="overflow-hidden h-full transition-shadow duration-300 hover:shadow-xl hover:shadow-primary/10">
                     <Image
-                        src={`https://placehold.co/400x300.png`}
+                        src={item.imageUrl}
                         alt={item.title}
                         data-ai-hint="social campaign event"
                         width={400}
