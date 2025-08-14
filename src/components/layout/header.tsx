@@ -32,7 +32,7 @@ export default function Header() {
       <div className="container flex h-20 max-w-screen-2xl items-center">
         <div className="flex-1 flex items-center">
             <Link href="/" className="mr-6 flex items-center space-x-3">
-              <Image src="/icon.jpg" alt="LaganLakshya Logo" width={40} height={40} className="h-10 w-10 rounded-md" />
+              <Image src="/icon.jpg" alt="LaganLakshya Logo" width={50} height={50} className="h-12 w-12 rounded-md" />
               <span className="font-bold text-xl sm:inline-block">
                 {content.appName}
               </span>

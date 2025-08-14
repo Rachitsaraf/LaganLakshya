@@ -13,7 +13,7 @@ export default function Footer() {
     <footer className="border-t">
       <div className="container mx-auto flex flex-col items-center gap-4 py-8">
         <Link href="/" className="flex items-center space-x-3">
-            <Image src="/icon.jpg" alt="LaganLakshya Logo" width={40} height={40} className="h-10 w-10 rounded-md" />
+            <Image src="/icon.jpg" alt="LaganLakshya Logo" width={50} height={50} className="h-12 w-12 rounded-md" />
             <span className="font-bold text-xl">
             {content.appName}
             </span>
