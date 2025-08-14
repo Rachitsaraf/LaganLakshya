@@ -332,10 +332,3 @@ export default function Home() {
       </Section>
     </div>
   );
-
-    
-    
-
-    
-
-

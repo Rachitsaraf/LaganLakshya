@@ -38,12 +38,12 @@ export default function Header() {
               </span>
             </Link>
         </div>
-        <nav className="hidden gap-8 text-lg font-medium md:flex flex-1 justify-center">
+        <nav className="hidden gap-6 text-lg font-medium md:flex flex-1 justify-center">
           {navItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="transition-colors hover:text-primary"
+              className="transition-colors hover:text-primary whitespace-nowrap"
             >
               {item.label}
             </Link>
