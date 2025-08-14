@@ -9,7 +9,7 @@ const contactFormSchema = z.object({
   age: z.coerce.number().min(1, 'Age must be a positive number.'),
   gender: z.enum(['male', 'female']),
   date: z.string(),
-  message: z.string().min(10, 'Message must be at least 10 characters.'),
+  message: z.string(),
 });
 
 export async function submitContactForm(formData: FormData) {

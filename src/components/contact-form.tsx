@@ -51,9 +51,7 @@ export function ContactForm() {
     date: z.date({
         required_error: language === 'hi' ? 'एक तारीख की आवश्यकता है।' : 'A date is required.',
     }),
-    message: z.string().min(10, {
-      message: language === 'hi' ? 'संदेश कम से कम 10 अक्षरों का होना चाहिए।' : 'Message must be at least 10 characters.',
-    }),
+    message: z.string(),
   });
 
   const form = useForm<z.infer<typeof formSchema>>({
@@ -185,9 +183,6 @@ export function ContactForm() {
                             mode="single"
                             selected={field.value}
                             onSelect={field.onChange}
-                            disabled={(date) =>
-                                date < new Date("1900-01-01")
-                            }
                             initialFocus
                         />
                         </PopoverContent>
