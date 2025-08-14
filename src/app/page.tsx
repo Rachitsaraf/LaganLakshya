@@ -252,8 +252,8 @@ export default function Home() {
                 </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
-                <div className="space-y-8">
+            <div className="grid grid-cols-1 md:grid-cols-5 gap-12 items-start">
+                <div className="space-y-8 md:col-span-3">
                     <Card className="p-6 shadow-lg">
                         <CardHeader className="p-0 pb-4">
                             <CardTitle className="text-2xl font-semibold">{contact.form.title}</CardTitle>
@@ -264,8 +264,8 @@ export default function Home() {
                     </Card>
                 </div>
 
-                <div className="space-y-8 flex flex-col">
-                    <div className="flex-grow">
+                <div className="space-y-8 flex flex-col md:col-span-2 h-full">
+                    <div className="flex-grow h-full">
                         <Image 
                             src="/contact/contact-image.jpg"
                             alt="Contact us"
@@ -330,5 +330,4 @@ export default function Home() {
       </Section>
     </div>
   );
-
-    
+}
