@@ -1,6 +1,9 @@
+
 'use server';
 
 import { z } from 'zod';
+import { db } from '@/lib/firebase';
+import { collection, addDoc } from 'firebase/firestore';
 
 const contactFormSchema = z.object({
   name: z.string().min(2, 'Name must be at least 2 characters.'),
@@ -33,14 +36,10 @@ export async function submitContactForm(formData: FormData) {
   }
 
   try {
-    // Here you would typically save the data to Firestore.
-    // Example:
-    // import { db } from '@/lib/firebase'; // Assuming you have firebase configured
-    // await addDoc(collection(db, 'contactSubmissions'), {
-    //   ...validationResult.data,
-    //   submittedAt: new Date(),
-    // });
-    console.log('Form data submitted:', validationResult.data);
+    await addDoc(collection(db, 'contactSubmissions'), {
+      ...validationResult.data,
+      submittedAt: new Date(),
+    });
     
     return { success: true };
   } catch (error) {
