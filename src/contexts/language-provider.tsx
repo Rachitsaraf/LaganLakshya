@@ -49,6 +49,7 @@ export function LanguageProvider({
   const value = {
     language,
     setLanguage: (lang: Language) => {
+      localStorage.setItem(storageKey, lang);
       setLanguage(lang);
     },
     toggleLanguage,
