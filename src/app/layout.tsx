@@ -7,8 +7,6 @@ import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
 import { WhatsAppButton } from '@/components/whatsapp-button';
-import { LanguageSelector } from '@/components/language-selector';
-import { LayoutWrapper } from '@/components/layout-wrapper';
 
 export const metadata: Metadata = {
   title: 'LaganLakshya',
@@ -33,13 +31,13 @@ export default function RootLayout({
         )}
       >
         <Providers>
-            <LayoutWrapper>
+            <div className="relative flex min-h-dvh flex-col bg-background">
                 <Header />
                 <main className="flex-1">{children}</main>
                 <Footer />
                 <WhatsAppButton phoneNumber="9826065409" />
                 <Toaster />
-            </LayoutWrapper>
+            </div>
         </Providers>
       </body>
     </html>
