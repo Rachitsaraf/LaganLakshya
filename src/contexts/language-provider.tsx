@@ -31,24 +31,22 @@ export function LanguageProvider({
   storageKey = 'lakshya-ui-language',
   ...props
 }: LanguageProviderProps) {
-  const [language, setLanguageState] = useState<Language>(() => {
-    if (typeof window === 'undefined') {
-      return defaultLanguage;
-    }
-    return (localStorage.getItem(storageKey) as Language) || defaultLanguage;
-  });
+  const [language, setLanguageState] = useState<Language>(defaultLanguage);
 
   useEffect(() => {
-    localStorage.setItem(storageKey, language);
-  }, [language, storageKey]);
-
+    const storedLanguage = localStorage.getItem(storageKey) as Language | null;
+    if (storedLanguage) {
+      setLanguageState(storedLanguage);
+    }
+  }, [storageKey]);
 
   const setLanguage = (lang: Language) => {
+    localStorage.setItem(storageKey, lang);
     setLanguageState(lang);
   };
 
   const toggleLanguage = () => {
-    setLanguageState((prev) => (prev === 'en' ? 'hi' : 'en'));
+    setLanguage(language === 'en' ? 'hi' : 'en');
   };
 
   const value = {
