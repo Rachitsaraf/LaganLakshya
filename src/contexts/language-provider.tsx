@@ -34,10 +34,9 @@ export function LanguageProvider({
   const [language, setLanguageState] = useState<Language>(defaultLanguage);
 
   const setLanguage = (lang: Language) => {
-    // We can still save the user's preference for the current session if they toggle it,
-    // but we will no longer read from it on initial load.
     if (typeof window !== 'undefined') {
-      localStorage.setItem(storageKey, lang);
+      // We are only setting the language for the current session.
+      sessionStorage.setItem(storageKey, lang);
     }
     setLanguageState(lang);
   };
