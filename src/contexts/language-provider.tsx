@@ -13,12 +13,14 @@ type LanguageProviderProps = {
 
 type LanguageProviderState = {
   language: Language;
+  languageSelected: boolean;
   setLanguage: (language: Language) => void;
   toggleLanguage: () => void;
 };
 
 const initialState: LanguageProviderState = {
   language: 'hi',
+  languageSelected: false,
   setLanguage: () => null,
   toggleLanguage: () => null,
 };
@@ -31,27 +33,35 @@ export function LanguageProvider({
   storageKey = 'lakshya-ui-language',
   ...props
 }: LanguageProviderProps) {
-  const [language, setLanguage] = useState<Language>(() => {
-    if (typeof window === 'undefined') {
-      return defaultLanguage;
-    }
-    return (localStorage.getItem(storageKey) as Language) || defaultLanguage;
-  });
+  const [language, setLanguageState] = useState<Language>(defaultLanguage);
+  const [languageSelected, setLanguageSelected] = useState<boolean>(false);
 
   useEffect(() => {
-    localStorage.setItem(storageKey, language);
-  }, [language, storageKey]);
+    const storedLanguage = localStorage.getItem(storageKey) as Language | null;
+    if (storedLanguage) {
+      setLanguageState(storedLanguage);
+      setLanguageSelected(true);
+    }
+  }, [storageKey]);
+
+  const setLanguage = (lang: Language) => {
+    localStorage.setItem(storageKey, lang);
+    setLanguageState(lang);
+    setLanguageSelected(true);
+  };
 
   const toggleLanguage = () => {
-    setLanguage((prev) => (prev === 'en' ? 'hi' : 'en'));
+    setLanguageState((prev) => {
+        const newLang = prev === 'en' ? 'hi' : 'en';
+        localStorage.setItem(storageKey, newLang);
+        return newLang;
+    });
   };
 
   const value = {
     language,
-    setLanguage: (lang: Language) => {
-      localStorage.setItem(storageKey, lang);
-      setLanguage(lang);
-    },
+    languageSelected,
+    setLanguage,
     toggleLanguage,
   };
 

@@ -1,3 +1,4 @@
+
 import type { Metadata } from 'next';
 import './globals.css';
 import { cn } from '@/lib/utils';
@@ -6,6 +7,8 @@ import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
 import { WhatsAppButton } from '@/components/whatsapp-button';
+import { LanguageSelector } from '@/components/language-selector';
+import { LayoutWrapper } from '@/components/layout-wrapper';
 
 export const metadata: Metadata = {
   title: 'LaganLakshya',
@@ -30,13 +33,13 @@ export default function RootLayout({
         )}
       >
         <Providers>
-          <div className="relative flex min-h-dvh flex-col bg-background">
-            <Header />
-            <main className="flex-1">{children}</main>
-            <Footer />
-          </div>
-          <WhatsAppButton phoneNumber="9826065409" />
-          <Toaster />
+            <LayoutWrapper>
+                <Header />
+                <main className="flex-1">{children}</main>
+                <Footer />
+                <WhatsAppButton phoneNumber="9826065409" />
+                <Toaster />
+            </LayoutWrapper>
         </Providers>
       </body>
     </html>
