@@ -17,7 +17,7 @@ type LanguageProviderState = {
 };
 
 const initialState: LanguageProviderState = {
-  language: 'en',
+  language: 'hi',
   setLanguage: () => null,
   toggleLanguage: () => null,
 };
@@ -26,7 +26,7 @@ const LanguageProviderContext = createContext<LanguageProviderState>(initialStat
 
 export function LanguageProvider({
   children,
-  defaultLanguage = 'en',
+  defaultLanguage = 'hi',
   storageKey = 'lakshya-ui-language',
   ...props
 }: LanguageProviderProps) {
