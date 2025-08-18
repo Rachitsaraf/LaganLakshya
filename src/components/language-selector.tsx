@@ -10,10 +10,10 @@ export function LanguageSelector() {
 
   return (
     <div className="fixed inset-0 z-[101] flex items-center justify-center bg-background/80 backdrop-blur-sm">
-      <div className="w-[90vw] max-w-md rounded-lg border bg-background/80 p-6 text-foreground shadow-lg">
+      <div className="w-[90vw] max-w-md p-6">
         <div className="flex flex-col items-center text-center">
             <Languages className="h-12 w-12 text-primary mb-2" />
-            <h2 className="text-2xl font-bold">Choose Your Language</h2>
+            <h2 className="text-2xl font-bold text-foreground">Choose Your Language</h2>
             <p className="text-muted-foreground">कृपया अपनी भाषा चुनें</p>
         </div>
         <div className="mt-6 flex flex-col gap-4">
