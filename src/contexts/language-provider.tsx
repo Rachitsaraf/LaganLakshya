@@ -1,7 +1,7 @@
 
 'use client';
 
-import React, { createContext, useContext, useEffect, useState, ReactNode } from 'react';
+import React, { createContext, useContext, useState, ReactNode } from 'react';
 
 export type Language = 'en' | 'hi';
 
@@ -33,15 +33,12 @@ export function LanguageProvider({
 }: LanguageProviderProps) {
   const [language, setLanguageState] = useState<Language>(defaultLanguage);
 
-  useEffect(() => {
-    const storedLanguage = localStorage.getItem(storageKey) as Language | null;
-    if (storedLanguage) {
-      setLanguageState(storedLanguage);
-    }
-  }, [storageKey]);
-
   const setLanguage = (lang: Language) => {
-    localStorage.setItem(storageKey, lang);
+    // We can still save the user's preference for the current session if they toggle it,
+    // but we will no longer read from it on initial load.
+    if (typeof window !== 'undefined') {
+      localStorage.setItem(storageKey, lang);
+    }
     setLanguageState(lang);
   };
 
