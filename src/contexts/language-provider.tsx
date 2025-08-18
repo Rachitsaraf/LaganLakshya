@@ -36,14 +36,6 @@ export function LanguageProvider({
   const [language, setLanguageState] = useState<Language>(defaultLanguage);
   const [languageSelected, setLanguageSelected] = useState<boolean>(false);
 
-  useEffect(() => {
-    const storedLanguage = localStorage.getItem(storageKey) as Language | null;
-    if (storedLanguage) {
-      setLanguageState(storedLanguage);
-      setLanguageSelected(true);
-    }
-  }, [storageKey]);
-
   const setLanguage = (lang: Language) => {
     localStorage.setItem(storageKey, lang);
     setLanguageState(lang);
