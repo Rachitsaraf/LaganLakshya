@@ -79,7 +79,6 @@ export const homeContent = {
             { title: "Community Health Checkup", imageUrl: "/group-visits/visit-3.jpg" },
             { title: "Skill Development Workshop", imageUrl: "/group-visits/visit-4.jpg" },
             { title: "Financial Literacy Session", imageUrl: "/group-visits/visit-5.jpg" },
-            { title: "Event with Local Leaders", imageUrl: "/group-visits/visit-6.jpg" },
         ]
     },
     partners: {
@@ -135,7 +134,6 @@ export const homeContent = {
           { title: "सामुदायिक स्वास्थ्य जांच", imageUrl: "/group-visits/visit-3.jpg" },
           { title: "कौशल विकास कार्यशाला", imageUrl: "/group-visits/visit-4.jpg" },
           { title: "वित्तीय साक्षरता सत्र", imageUrl: "/group-visits/visit-5.jpg" },
-          { title: "स्थानीय नेताओं के साथ कार्यक्रम", imageUrl: "/group-visits/visit-6.jpg" },
       ]
     },
     partners: {
@@ -401,5 +399,3 @@ mobileNumber: {
     },
   },
 };
-
-    
