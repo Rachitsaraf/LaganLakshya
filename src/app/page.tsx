@@ -82,8 +82,7 @@ export default function Home() {
       <Section id="home" className="!p-0">
         <div className="relative h-[60vh] min-h-[400px] w-full">
             <Image
-              key="hero-image-v2"
-              src="/hero/hero-image.jpg"
+              src="/hero/hero-image.jpg?v=3"
               alt="Lagan Lakshya organization members group photo"
               data-ai-hint="community social work"
               fill
