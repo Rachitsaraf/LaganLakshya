@@ -125,8 +125,15 @@ export const aboutContent = {
   en: {
     title: "About Our Organization",
     establishment: {
-      title: "Establishment",
-      content: "LaganLakshya Social Welfare Committee was founded with the aim of creating a significant and positive impact on society by addressing key challenges in welfare and education.",
+      title: "Our Establishment",
+      society: {
+        title: "Lagan Lakshya Social Welfare Society",
+        content: "Established on 26.03.2012 under the Firm and Society Act, 1973 (Act No. 44 of 1973) and registered under the Madhya Pradesh Society Act. It is continuously progressing towards the upliftment of women.",
+      },
+      saksh: {
+        title: "Lagan Lakshya Saksh Sahakari Sanstha Maryadit",
+        content: "Established on 09.02.2016 and registered under the Madhya Pradesh Cooperative Societies Act, 1960 (Act No. 17 of 1961, Section 7). It is continuously striving for women's livelihood and creating new milestones of success.",
+      },
     },
     mission: {
       title: "Our Mission",
@@ -157,8 +164,15 @@ export const aboutContent = {
   hi: {
     title: "हमारे संगठन के बारे में",
     establishment: {
-      title: "स्थापना",
-      content: "लगन लक्ष्य सामाजिक कल्याण समिति की स्थापना कल्याण और शिक्षा में प्रमुख चुनौतियों का समाधान करके समाज पर एक महत्वपूर्ण और सकारात्मक प्रभाव पैदा करने के उद्देश्य से की गई थी।",
+      title: "हमारी स्थापना",
+      society: {
+        title: "लगन लक्ष्य सामाजिक कल्याण समिति",
+        content: "फर्म एवं सोसायटी अधिनियम, 1973 (1973 का अधिनियम क्रमांक 44) के तहत 26.03.2012 को स्थापित और मध्य प्रदेश सोसायटी अधिनियम के तहत पंजीकृत। यह महिलाओं के उत्थान की दिशा में निरंतर प्रगति कर रहा है।",
+      },
+      saksh: {
+        title: "लगन लक्ष्य साख सहकारी संस्था मर्यादित",
+        content: "09.02.2016 को स्थापित और मध्य प्रदेश सहकारी सोसायटी अधिनियम, 1960 (1961 का अधिनियम क्रमांक 17, धारा 7) के तहत पंजीकृत। यह महिलाओं की आजीविका के लिए निरंतर प्रयासरत है और सफलता के नए कीर्तिमान स्थापित कर रहा है।",
+      },
     },
     mission: {
       title: "हमारा ध्येय",
@@ -357,7 +371,7 @@ export const donateContent = {
       title: "व्यापारी का नाम",
       name: "लगन लक्ष्य सामाजिक कल्याण समिति",
     },
-    mobileNumber: {
+mobileNumber: {
       title: "मोबाइल नंबर",
       number: "7771001741",
     },

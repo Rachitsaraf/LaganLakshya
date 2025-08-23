@@ -3,9 +3,9 @@
 
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowRight, BookOpen, HeartHandshake, Users, Mail, MapPin, Phone, Target, Rocket, Goal, BadgeCheck, Shield, HelpCircle, Megaphone, HeartPulse } from 'lucide-react';
+import { ArrowRight, BookOpen, HeartHandshake, Users, Mail, MapPin, Phone, Target, Rocket, Goal, BadgeCheck, Shield, HelpCircle, Megaphone, HeartPulse, Building, Handshake } from 'lucide-react';
 import { useLanguage } from '@/contexts/language-provider';
 import { homeContent, commonContent, aboutContent, contactContent, faqContent } from '@/lib/content';
 import Image from 'next/image';
@@ -15,10 +15,10 @@ import { Separator } from '@/components/ui/separator';
 import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from '@/components/ui/carousel';
 
 const InfoCard = ({ icon, title, children }: { icon: React.ReactNode, title: string, children: React.ReactNode }) => (
-    <Card className="bg-card/80 backdrop-blur-sm shadow-lg hover:shadow-primary/20 transition-shadow duration-300">
+    <Card className="bg-card/80 backdrop-blur-sm shadow-lg hover:shadow-primary/20 transition-shadow duration-300 h-full">
       <CardHeader className="flex flex-row items-center gap-4 space-y-0 pb-2">
         {icon}
-        <CardTitle className="font-headline text-2xl font-semibold">{title}</CardTitle>
+        <CardTitle className="font-headline text-xl font-semibold">{title}</CardTitle>
       </CardHeader>
       <CardContent>
         {children}
@@ -233,45 +233,103 @@ export default function Home() {
 
       <Section id="about" className="bg-card/50">
         <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-12">
-                <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
-                {about.title}
-                </h1>
-            </div>
-
-            <div className="space-y-10">
-                <InfoCard icon={<Target className="h-8 w-8 text-primary" />} title={about.establishment.title}>
-                  <p className="text-lg text-card-foreground">{about.establishment.content}</p>
+          <div className="text-center mb-12">
+            <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
+              {about.title}
+            </h1>
+          </div>
+      
+          <div className="space-y-12">
+            <motion.div
+              initial={{ opacity: 0, x: -50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.7 }}
+            >
+              <Card className="bg-card/80 backdrop-blur-sm shadow-lg hover:shadow-primary/20 transition-shadow duration-300">
+                <CardHeader>
+                  <CardTitle className="font-headline text-2xl md:text-3xl font-semibold text-center">{about.establishment.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                  <div className="space-y-4">
+                    <h3 className="font-bold text-xl text-primary flex items-center gap-2">
+                      <Building className="h-6 w-6"/>
+                      {about.establishment.society.title}
+                    </h3>
+                    <p className="text-lg text-card-foreground">{about.establishment.society.content}</p>
+                  </div>
+                  <div className="space-y-4">
+                    <h3 className="font-bold text-xl text-primary flex items-center gap-2">
+                      <Handshake className="h-6 w-6"/>
+                      {about.establishment.saksh.title}
+                    </h3>
+                    <p className="text-lg text-card-foreground">{about.establishment.saksh.content}</p>
+                  </div>
+                </CardContent>
+              </Card>
+            </motion.div>
+      
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+              <motion.div
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true, amount: 0.5 }}
+                transition={{ duration: 0.5, delay: 0.2 }}
+              >
+                <InfoCard icon={<Rocket className="h-8 w-8 text-primary" />} title={about.mission.title}>
+                  <p className="text-lg text-card-foreground">{about.mission.content}</p>
                 </InfoCard>
-
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-                  <InfoCard icon={<Rocket className="h-8 w-8 text-primary" />} title={about.mission.title}>
-                      <p className="text-lg text-card-foreground">{about.mission.content}</p>
-                  </InfoCard>
-                  
-                  <InfoCard icon={<Goal className="h-8 w-8 text-primary" />} title={about.vision.title}>
-                      <p className="text-lg text-card-foreground">{about.vision.content}</p>
-                  </InfoCard>
-                </div>
-
-                <InfoCard icon={<BadgeCheck className="h-8 w-8 text-primary" />} title={about.objectives.title}>
-                  <ul className="space-y-3 text-lg text-card-foreground list-disc pl-5">
-                      {about.objectives.items.map((item, index) => (
-                      <li key={index}>{item}</li>
-                      ))}
-                  </ul>
+              </motion.div>
+              <motion.div
+                 initial={{ opacity: 0, scale: 0.9 }}
+                 whileInView={{ opacity: 1, scale: 1 }}
+                 viewport={{ once: true, amount: 0.5 }}
+                 transition={{ duration: 0.5, delay: 0.4 }}
+              >
+                <InfoCard icon={<Goal className="h-8 w-8 text-primary" />} title={about.vision.title}>
+                  <p className="text-lg text-card-foreground">{about.vision.content}</p>
                 </InfoCard>
-
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-                    <InfoCard icon={<Shield className="h-8 w-8 text-green-500" />} title={about.strengths.title}>
-                        <p className="text-lg text-card-foreground">{about.strengths.content}</p>
-                    </InfoCard>
-
-                    <InfoCard icon={<Shield className="h-8 w-8 text-red-500" />} title={about.challenges.title}>
-                        <p className="text-lg text-card-foreground">{about.challenges.content}</p>
-                    </InfoCard>
-                </div>
+              </motion.div>
             </div>
+      
+            <motion.div
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.6 }}
+            >
+              <InfoCard icon={<BadgeCheck className="h-8 w-8 text-primary" />} title={about.objectives.title}>
+                <ul className="space-y-3 text-lg text-card-foreground list-disc pl-5">
+                  {about.objectives.items.map((item, index) => (
+                    <li key={index}>{item}</li>
+                  ))}
+                </ul>
+              </InfoCard>
+            </motion.div>
+      
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+              <motion.div
+                initial={{ opacity: 0, x: -50 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.5 }}
+                transition={{ duration: 0.7 }}
+              >
+                <InfoCard icon={<Shield className="h-8 w-8 text-green-500" />} title={about.strengths.title}>
+                  <p className="text-lg text-card-foreground">{about.strengths.content}</p>
+                </InfoCard>
+              </motion.div>
+              <motion.div
+                initial={{ opacity: 0, x: 50 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.5 }}
+                transition={{ duration: 0.7 }}
+              >
+                <InfoCard icon={<Shield className="h-8 w-8 text-red-500" />} title={about.challenges.title}>
+                  <p className="text-lg text-card-foreground">{about.challenges.content}</p>
+                </InfoCard>
+              </motion.div>
+            </div>
+          </div>
         </div>
       </Section>
       <Separator />
