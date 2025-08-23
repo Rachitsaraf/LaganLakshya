@@ -70,6 +70,18 @@ export const homeContent = {
             { title: "Cultural Heritage Celebration", imageUrl: "/campaigns/campaign-8.jpg" },
         ]
     },
+    groupVisits: {
+        title: "Group Visits",
+        subtitle: "See our teams in action, visiting and supporting communities.",
+        items: [
+            { title: "Visit to Rural Village", imageUrl: "/group-visits/visit-1.jpg" },
+            { title: "Meeting with Self-Help Group", imageUrl: "/group-visits/visit-2.jpg" },
+            { title: "Community Health Checkup", imageUrl: "/group-visits/visit-3.jpg" },
+            { title: "Skill Development Workshop", imageUrl: "/group-visits/visit-4.jpg" },
+            { title: "Financial Literacy Session", imageUrl: "/group-visits/visit-5.jpg" },
+            { title: "Event with Local Leaders", imageUrl: "/group-visits/visit-6.jpg" },
+        ]
+    },
     partners: {
       title: "Our Partners",
       subtitle: "We are proud to collaborate with leading institutions to drive our mission forward.",
@@ -113,6 +125,18 @@ export const homeContent = {
             { title: "खाद्य वितरण अभियान", imageUrl: "/campaigns/campaign-7.jpg" },
             { title: "सांस्कृतिक विरासत उत्सव", imageUrl: "/campaigns/campaign-8.jpg" },
         ]
+    },
+    groupVisits: {
+      title: "समूह भ्रमण",
+      subtitle: "हमारी टीमों को समुदायों का दौरा करते और उनका समर्थन करते हुए देखें।",
+      items: [
+          { title: "ग्रामीण गाँव का दौरा", imageUrl: "/group-visits/visit-1.jpg" },
+          { title: "स्वयं सहायता समूह के साथ बैठक", imageUrl: "/group-visits/visit-2.jpg" },
+          { title: "सामुदायिक स्वास्थ्य जांच", imageUrl: "/group-visits/visit-3.jpg" },
+          { title: "कौशल विकास कार्यशाला", imageUrl: "/group-visits/visit-4.jpg" },
+          { title: "वित्तीय साक्षरता सत्र", imageUrl: "/group-visits/visit-5.jpg" },
+          { title: "स्थानीय नेताओं के साथ कार्यक्रम", imageUrl: "/group-visits/visit-6.jpg" },
+      ]
     },
     partners: {
       title: "हमारे भागीदार",
@@ -377,3 +401,5 @@ mobileNumber: {
     },
   },
 };
+
+    
