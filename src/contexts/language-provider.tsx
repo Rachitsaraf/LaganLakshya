@@ -1,7 +1,7 @@
 
 'use client';
 
-import React, { createContext, useContext, useState, ReactNode } from 'react';
+import React, { createContext, useContext, useState, ReactNode, useEffect } from 'react';
 
 export type Language = 'en' | 'hi';
 
@@ -33,11 +33,16 @@ export function LanguageProvider({
 }: LanguageProviderProps) {
   const [language, setLanguageState] = useState<Language>(defaultLanguage);
 
-  const setLanguage = (lang: Language) => {
-    if (typeof window !== 'undefined') {
-      // We are only setting the language for the current session.
-      sessionStorage.setItem(storageKey, lang);
+  useEffect(() => {
+    // On mount, read from session storage. This runs only on the client.
+    const storedLanguage = sessionStorage.getItem(storageKey) as Language | null;
+    if (storedLanguage) {
+      setLanguageState(storedLanguage);
     }
+  }, [storageKey]);
+
+  const setLanguage = (lang: Language) => {
+    sessionStorage.setItem(storageKey, lang);
     setLanguageState(lang);
   };
 

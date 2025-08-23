@@ -21,6 +21,7 @@ export default function Header() {
     { href: '#home', label: content.nav.home },
     { href: '#about', label: content.nav.about },
     { href: '#campaigns', label: content.nav.campaigns },
+    { href: '/donate', label: content.nav.donate },
     { href: '#contact', label: content.nav.contact },
     { href: '#faq', label: content.nav.faq },
   ];

@@ -9,6 +9,7 @@ export const commonContent = {
       home: "Home",
       about: "About Us",
       campaigns: "Campaigns",
+      donate: "Donate Us",
       contact: "Contact",
       faq: "FAQ",
     },
@@ -22,6 +23,7 @@ export const commonContent = {
       home: "होम",
       about: "हमारे बारे में",
       campaigns: "अभियान",
+      donate: "दान करें",
       contact: "संपर्क",
       faq: "सामान्य प्रश्न",
     },
@@ -323,6 +325,33 @@ export const contactContent = {
       submit: "संदेश भेजें",
       success: "संदेश सफलतापूर्वक भेजा गया! हम जल्द ही आपसे संपर्क करेंगे।",
       error: "संदेश भेजने में विफल। कृपया बाद में पुन: प्रयास करें।",
+    },
+  },
+};
+
+export const donateContent = {
+  en: {
+    title: "Donate Us",
+    subtitle: "Your contribution will help us continue our mission to empower communities. Scan the QR code to donate.",
+    merchantName: {
+      title: "Merchant Name",
+      name: "Lagan Lakshya Samajik Kalyan Samiti",
+    },
+    mobileNumber: {
+      title: "Mobile Number",
+      number: "7771001741",
+    },
+  },
+  hi: {
+    title: "दान करें",
+    subtitle: "आपका योगदान हमें समुदायों को सशक्त बनाने के हमारे मिशन को जारी रखने में मदद करेगा। दान करने के लिए क्यूआर कोड को स्कैन करें।",
+    merchantName: {
+      title: "व्यापारी का नाम",
+      name: "लगन लक्ष्य सामाजिक कल्याण समिति",
+    },
+    mobileNumber: {
+      title: "मोबाइल नंबर",
+      number: "7771001741",
     },
   },
 };
