@@ -2,7 +2,7 @@
 'use client';
 
 import { useLanguage } from '@/contexts/language-provider';
-import { commonContent, donateContent } from '@/lib/content';
+import { donateContent } from '@/lib/content';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
@@ -33,7 +33,7 @@ export default function DonatePage() {
             </CardDescription>
           </CardHeader>
           <CardContent className="flex flex-col items-center space-y-6">
-            <div className="w-full max-w-xs p-4 border-2 border-dashed rounded-lg">
+            <div className="w-full max-w-xs p-4 border-2 border-dashed rounded-lg border-primary/50">
               <Image
                 src="/qr-code.jpg"
                 alt="Donation QR Code"
