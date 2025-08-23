@@ -72,9 +72,9 @@ export default function Home() {
   ];
 
   const partners = [
-    { name: 'ICICI Bank', logoUrl: 'https://placehold.co/150x60.png' },
-    { name: 'HDFC Bank', logoUrl: 'https://placehold.co/150x60.png' },
-    { name: 'YES Bank', logoUrl: 'https://placehold.co/150x60.png' },
+    { name: 'ICICI Bank' },
+    { name: 'HDFC Bank' },
+    { name: 'YES Bank' },
   ];
 
   return (
@@ -220,16 +220,10 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="grayscale transition-all duration-300 hover:grayscale-0"
               >
-                <Image
-                  src={partner.logoUrl}
-                  alt={`${partner.name} logo`}
-                  width={150}
-                  height={60}
-                  className="object-contain"
-                  data-ai-hint={`${partner.name.toLowerCase()} bank logo`}
-                />
+                <div className="text-2xl font-semibold text-muted-foreground tracking-wider">
+                  {partner.name}
+                </div>
               </motion.div>
             ))}
           </div>
