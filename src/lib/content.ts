@@ -33,7 +33,7 @@ export const commonContent = {
 export const homeContent = {
   en: {
     hero: {
-      title: "LaganLakshya Social Welfare Committee",
+      title: "lagan lakshya samaajik kalyaan samiti",
       subtitle: "Lagan Lakshya works to empower underprivileged women in Madhya Pradesh by forming self-help groups, offering microfinance, promoting financial literacy, and creating livelihood opportunities.",
     },
     features: {
