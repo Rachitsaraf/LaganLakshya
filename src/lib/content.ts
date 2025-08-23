@@ -76,7 +76,6 @@ export const homeContent = {
         items: [
             { title: "Visit to Rural Village", imageUrl: "/group-visits/visit-1.jpg" },
             { title: "Meeting with Self-Help Group", imageUrl: "/group-visits/visit-2.jpg" },
-            { title: "Community Health Checkup", imageUrl: "/group-visits/visit-3.jpg" },
             { title: "Skill Development Workshop", imageUrl: "/group-visits/visit-4.jpg" },
             { title: "Financial Literacy Session", imageUrl: "/group-visits/visit-5.jpg" },
         ]
@@ -131,7 +130,6 @@ export const homeContent = {
       items: [
           { title: "ग्रामीण गाँव का दौरा", imageUrl: "/group-visits/visit-1.jpg" },
           { title: "स्वयं सहायता समूह के साथ बैठक", imageUrl: "/group-visits/visit-2.jpg" },
-          { title: "सामुदायिक स्वास्थ्य जांच", imageUrl: "/group-visits/visit-3.jpg" },
           { title: "कौशल विकास कार्यशाला", imageUrl: "/group-visits/visit-4.jpg" },
           { title: "वित्तीय साक्षरता सत्र", imageUrl: "/group-visits/visit-5.jpg" },
       ]
