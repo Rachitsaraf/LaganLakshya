@@ -229,7 +229,7 @@ export const faqContent = {
             },
             {
                 question: "Do you offer LIC policies?",
-                answer: "Yes, we provide LIC Micro Premium Centre services including health insurance. Our LIC Micro Insurance policies start from ₹10,000 and go up to ₹2,00,000, catering to different financial capacities."
+                answer: "Yes, we provide LIC Micro Premium Centre services including health insurance. Our LIC Micro Insurance policies start from INR 10,000 and go up to INR 2,00,000, catering to different financial capacities."
             },
             {
                 question: "What interest rates does the Sanstha offer on FDR?",
@@ -267,7 +267,7 @@ export const faqContent = {
             },
             {
                 question: "क्या आप एलआईसी पॉलिसियां प्रदान करते हैं?",
-                answer: "हाँ, हम स्वास्थ्य बीमा सहित एलआईसी माइक्रो प्रीमियम सेंटर सेवाएं प्रदान करते हैं। हमारी एलआईसी माइक्रो बीमा पॉलिसियां ₹10,000 से शुरू होकर ₹2,00,000 तक जाती हैं, जो विभिन्न वित्तीय क्षमताओं को पूरा करती हैं।"
+                answer: "हाँ, हम स्वास्थ्य बीमा सहित एलआईसी माइक्रो प्रीमियम सेंटर सेवाएं प्रदान करते हैं। हमारी एलआईसी माइक्रो बीमा पॉलिसियां INR 10,000 से शुरू होकर INR 2,00,000 तक जाती हैं, जो विभिन्न वित्तीय क्षमताओं को पूरा करती हैं।"
             },
             {
                 question: "संस्था एफडीआर पर क्या ब्याज दरें प्रदान करती है?",
