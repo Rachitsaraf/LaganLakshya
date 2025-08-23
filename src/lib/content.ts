@@ -69,7 +69,11 @@ export const homeContent = {
             { title: "Food Distribution Drive", imageUrl: "/campaigns/campaign-7.jpg" },
             { title: "Cultural Heritage Celebration", imageUrl: "/campaigns/campaign-8.jpg" },
         ]
-    }
+    },
+    partners: {
+      title: "Our Partners",
+      subtitle: "We are proud to collaborate with leading institutions to drive our mission forward.",
+    },
   },
   hi: {
     hero: {
@@ -109,7 +113,11 @@ export const homeContent = {
             { title: "खाद्य वितरण अभियान", imageUrl: "/campaigns/campaign-7.jpg" },
             { title: "सांस्कृतिक विरासत उत्सव", imageUrl: "/campaigns/campaign-8.jpg" },
         ]
-    }
+    },
+    partners: {
+      title: "हमारे भागीदार",
+      subtitle: "हम अपने मिशन को आगे बढ़ाने के लिए अग्रणी संस्थानों के साथ सहयोग करने पर गर्व महसूस करते हैं।",
+    },
   },
 };
 

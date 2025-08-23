@@ -71,6 +71,12 @@ export default function Home() {
     },
   ];
 
+  const partners = [
+    { name: 'ICICI Bank', logoUrl: 'https://placehold.co/150x60.png' },
+    { name: 'HDFC Bank', logoUrl: 'https://placehold.co/150x60.png' },
+    { name: 'YES Bank', logoUrl: 'https://placehold.co/150x60.png' },
+  ];
+
   return (
     <div className="flex flex-col items-center">
       <Section id="home" className="!p-0">
@@ -192,6 +198,41 @@ export default function Home() {
             <CarouselPrevious />
             <CarouselNext />
           </Carousel>
+        </div>
+      </Section>
+      <Separator />
+
+      <Section id="partners">
+        <div className="container mx-auto px-4">
+          <div className="mb-12 text-center">
+            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline">
+              {home.partners.title}
+            </h2>
+            <p className="mx-auto mt-4 max-w-3xl text-xl text-muted-foreground">
+              {home.partners.subtitle}
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12">
+            {partners.map((partner, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                className="grayscale transition-all duration-300 hover:grayscale-0"
+              >
+                <Image
+                  src={partner.logoUrl}
+                  alt={`${partner.name} logo`}
+                  width={150}
+                  height={60}
+                  className="object-contain"
+                  data-ai-hint={`${partner.name.toLowerCase()} bank logo`}
+                />
+              </motion.div>
+            ))}
+          </div>
         </div>
       </Section>
       <Separator />
