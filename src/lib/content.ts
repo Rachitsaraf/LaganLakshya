@@ -10,6 +10,7 @@ export const commonContent = {
       features: "Features",
       about: "About Us",
       campaigns: "Campaigns",
+      team: "Our Team",
       donate: "Donate Us",
       contact: "Contact",
       faq: "FAQ",
@@ -25,6 +26,7 @@ export const commonContent = {
       features: "विशेषताएँ",
       about: "हमारे बारे में",
       campaigns: "अभियान",
+      team: "हमारी टीम",
       donate: "दान करें",
       contact: "संपर्क",
       faq: "सामान्य प्रश्न",
@@ -390,4 +392,31 @@ mobileNumber: {
       number: "7771001741",
     },
   },
+};
+
+export const teamContent = {
+  en: {
+    title: "Our Team",
+    description: "Lagan Lakshya Sanstha is powered by a dedicated, dynamic, and diverse team united by a shared passion for driving positive change. Our extended family includes our core employees, the dedicated volunteers who contribute their time and energy, the expert advisors who continually challenge and guide our vision, and our invaluable community partners with whom we collaborate to achieve our common goals of empowerment and progress.",
+    members: [
+      { name: 'Team Member 1', imageUrl: '/team/member-1.jpg' },
+      { name: 'Team Member 2', imageUrl: '/team/member-2.jpg' },
+      { name: 'Team Member 3', imageUrl: '/team/member-3.jpg' },
+      { name: 'Team Member 4', imageUrl: '/team/member-4.jpg' },
+      { name: 'Team Member 5', imageUrl: '/team/member-5.jpg' },
+      { name: 'Team Member 6', imageUrl: '/team/member-6.jpg' },
+    ]
+  },
+  hi: {
+    title: "हमारी टीम",
+    description: "लगन लक्ष्य संस्था एक समर्पित, गतिशील और विविध टीम द्वारा संचालित है जो सकारात्मक बदलाव लाने के साझा जुनून से एकजुट है। हमारे विस्तारित परिवार में हमारे मुख्य कर्मचारी, अपना समय और ऊर्जा देने वाले समर्पित स्वयंसेवक, हमारी दृष्टि को लगातार चुनौती देने और मार्गदर्शन करने वाले विशेषज्ञ सलाहकार, और हमारे अमूल्य सामुदायिक भागीदार शामिल हैं जिनके साथ हम सशक्तिकरण और प्रगति के अपने सामान्य लक्ष्यों को प्राप्त करने के लिए सहयोग करते हैं।",
+    members: [
+        { name: 'टीम सदस्य 1', imageUrl: '/team/member-1.jpg' },
+        { name: 'टीम सदस्य 2', imageUrl: '/team/member-2.jpg' },
+        { name: 'टीम सदस्य 3', imageUrl: '/team/member-3.jpg' },
+        { name: 'टीम सदस्य 4', imageUrl: '/team/member-4.jpg' },
+        { name: 'टीम सदस्य 5', imageUrl: '/team/member-5.jpg' },
+        { name: 'टीम सदस्य 6', imageUrl: '/team/member-6.jpg' },
+    ]
+  }
 };

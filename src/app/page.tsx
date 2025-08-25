@@ -7,7 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { ArrowRight, BookOpen, HeartHandshake, Users, Mail, MapPin, Phone, Rocket, BadgeCheck, Shield, Building, Handshake, Heart, HeartPulse } from 'lucide-react';
 import { useLanguage } from '@/contexts/language-provider';
-import { homeContent, commonContent, aboutContent, contactContent, faqContent, donateContent } from '@/lib/content';
+import { homeContent, commonContent, aboutContent, contactContent, faqContent, donateContent, teamContent } from '@/lib/content';
 import Image from 'next/image';
 import { ContactForm } from '@/components/contact-form';
 import { motion } from 'framer-motion';
@@ -48,6 +48,7 @@ export default function Home() {
   const contact = contactContent[language];
   const faq = faqContent[language];
   const donate = donateContent[language];
+  const team = teamContent[language];
 
 
   const features = [
@@ -236,6 +237,50 @@ export default function Home() {
                           src={item.imageUrl}
                           alt={item.title}
                           data-ai-hint="community group visit"
+                          width={400}
+                          height={300}
+                          className="w-full h-full object-cover"
+                        />
+                      </CardContent>
+                    </Card>
+                  </div>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <CarouselPrevious />
+            <CarouselNext />
+          </Carousel>
+        </div>
+      </Section>
+      <Separator />
+
+      <Section id="team" className="bg-card/50">
+        <div className="container mx-auto px-4 flex flex-col items-center">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline text-center">
+              {team.title}
+            </h2>
+            <p className="mx-auto mt-4 max-w-3xl text-xl text-muted-foreground">
+              {team.description}
+            </p>
+          </div>
+          <Carousel
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            className="w-full max-w-sm sm:max-w-xl md:max-w-3xl lg:max-w-5xl"
+          >
+            <CarouselContent>
+              {team.members.map((item, index) => (
+                <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                  <div className="p-1">
+                    <Card className="overflow-hidden">
+                      <CardContent className="flex aspect-[4/3] items-center justify-center p-0">
+                        <Image
+                          src={item.imageUrl}
+                          alt={item.name}
+                          data-ai-hint="team member portrait"
                           width={400}
                           height={300}
                           className="w-full h-full object-cover"
