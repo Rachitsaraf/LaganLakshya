@@ -274,7 +274,7 @@ export default function Home() {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="relative h-20 w-48"
               >
-                <div className="relative h-full w-full grayscale transition-all duration-300 hover:grayscale-0">
+                <div className="relative h-full w-full transition-all duration-300">
                   <Image
                     src={partner.logoUrl}
                     alt={`${partner.name} logo`}
