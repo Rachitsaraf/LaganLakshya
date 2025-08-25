@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useForm } from 'react-hook-form';
@@ -18,7 +19,7 @@ import { useLanguage } from '@/contexts/language-provider';
 import { contactContent } from '@/lib/content';
 import { submitContactForm } from '@/app/contact/actions';
 import { useToast } from '@/hooks/use-toast';
-import { useTransition } from 'react';
+import { useTransition, useState } from 'react';
 import { Popover, PopoverContent, PopoverTrigger } from './ui/popover';
 import { cn } from '@/lib/utils';
 import { CalendarIcon } from 'lucide-react';
@@ -31,6 +32,7 @@ export function ContactForm() {
   const content = contactContent[language].form;
   const { toast } = useToast();
   const [isPending, startTransition] = useTransition();
+  const [isDatePickerOpen, setIsDatePickerOpen] = useState(false);
 
   const formSchema = z.object({
     name: z.string().min(2, {
@@ -162,7 +164,7 @@ export function ContactForm() {
                 render={({ field }) => (
                     <FormItem className="flex flex-col">
                     <FormLabel>{content.date}</FormLabel>
-                    <Popover>
+                    <Popover open={isDatePickerOpen} onOpenChange={setIsDatePickerOpen}>
                         <PopoverTrigger asChild>
                         <FormControl>
                             <Button
@@ -185,7 +187,10 @@ export function ContactForm() {
                         <Calendar
                             mode="single"
                             selected={field.value}
-                            onSelect={field.onChange}
+                            onSelect={(date) => {
+                                field.onChange(date);
+                                setIsDatePickerOpen(false);
+                            }}
                             initialFocus
                         />
                         </PopoverContent>
