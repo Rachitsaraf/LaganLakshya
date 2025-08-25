@@ -74,10 +74,10 @@ export default function Home() {
   ];
 
   const partners = [
-    { name: 'ICICI Bank', logoUrl: 'https://placehold.co/200x60.png', hint: 'ICICI Bank logo' },
-    { name: 'HDFC Bank', logoUrl: 'https://placehold.co/200x60.png', hint: 'HDFC Bank logo' },
-    { name: 'YES Bank', logoUrl: 'https://placehold.co/200x60.png', hint: 'YES Bank logo' },
-    { name: 'LIC', logoUrl: 'https://placehold.co/200x60.png', hint: 'LIC logo' },
+    { name: 'ICICI Bank', logoUrl: '/logos/icici-bank.png', hint: 'ICICI Bank logo' },
+    { name: 'HDFC Bank', logoUrl: '/logos/hdfc-bank.png', hint: 'HDFC Bank logo' },
+    { name: 'YES Bank', logoUrl: '/logos/yes-bank.png', hint: 'YES Bank logo' },
+    { name: 'LIC', logoUrl: '/logos/lic.png', hint: 'LIC logo' },
   ];
 
   return (
@@ -250,7 +250,6 @@ export default function Home() {
       </Section>
       <Separator />
 
-
       <Section id="partners">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
@@ -324,7 +323,7 @@ export default function Home() {
             </motion.div>
       
             <div className="grid grid-cols-1 md:grid-cols-1 gap-10 justify-center">
-              <motion.div
+               <motion.div
                 initial={{ opacity: 0, scale: 0.9 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true, amount: 0.5 }}
@@ -512,3 +511,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
