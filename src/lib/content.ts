@@ -366,7 +366,7 @@ export const contactContent = {
 export const donateContent = {
   en: {
     title: "Donate Us",
-    subtitle: "Your contribution will help us continue our mission to empower communities. Scan the QR code to donate.",
+    subtitle: "Donation Your support enables Lagan Lakshya to provide women with self-help groups, microloans, financial training, and sustainable livelihood opportunities. Give today and help her build a future of dignity and independence.",
     merchantName: {
       title: "Merchant Name",
       name: "Lagan Lakshya Samajik Kalyan Samiti",
@@ -378,7 +378,7 @@ export const donateContent = {
   },
   hi: {
     title: "दान करें",
-    subtitle: "आपका योगदान हमें समुदायों को सशक्त बनाने के हमारे मिशन को जारी रखने में मदद करेगा। दान करने के लिए क्यूआर कोड को स्कैन करें।",
+    subtitle: "आपका समर्थन लगन लक्ष्य को महिलाओं को स्वयं सहायता समूह, सूक्ष्म ऋण, वित्तीय प्रशिक्षण और स्थायी आजीविका के अवसर प्रदान करने में सक्षम बनाता है। आज ही दान दें और उसे सम्मान और स्वतंत्रता का भविष्य बनाने में मदद करें।",
     merchantName: {
       title: "व्यापारी का नाम",
       name: "लगन लक्ष्य सामाजिक कल्याण समिति",
