@@ -270,14 +270,14 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
+                className="relative h-20 w-48"
               >
                 <Image
                   src={partner.logoUrl}
                   alt={`${partner.name} logo`}
                   data-ai-hint={partner.hint}
-                  width={200}
-                  height={60}
-                  className="h-16 w-auto object-contain"
+                  fill
+                  className="object-contain"
                 />
               </motion.div>
             ))}
@@ -515,6 +515,8 @@ export default function Home() {
 }
 
     
+    
+
     
 
     
