@@ -55,8 +55,8 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-20 max-w-screen-2xl items-center justify-between">
-        <div className="flex items-center">
+      <div className="container flex h-20 max-w-screen-2xl items-center">
+        <div className="flex items-center flex-shrink-0">
             <Link href="/" className="mr-6 flex items-center space-x-3">
               <Image src="/icon.jpg" alt="LaganLakshya Logo" width={50} height={50} className="h-12 w-12 rounded-md" />
               <span className="font-bold text-xl sm:inline-block">
@@ -64,7 +64,8 @@ export default function Header() {
               </span>
             </Link>
         </div>
-        <div className="flex-1 flex justify-center md:justify-center">
+
+        <div className="flex-1 flex justify-center items-center">
           <nav className="hidden gap-6 text-lg font-medium md:flex">
             {navItems.map((item) => (
               <Link
@@ -81,7 +82,8 @@ export default function Header() {
             ))}
           </nav>
         </div>
-        <div className="flex items-center justify-end space-x-2">
+
+        <div className="flex items-center justify-end space-x-2 flex-shrink-0">
           <LanguageToggle />
           <ThemeToggle />
           <Sheet open={isSheetOpen} onOpenChange={setIsSheetOpen}>
