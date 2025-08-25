@@ -9,22 +9,46 @@ import { ThemeToggle } from '@/components/theme-toggle';
 import { LanguageToggle } from '@/components/language-toggle';
 import { useLanguage } from '@/contexts/language-provider';
 import { commonContent } from '@/lib/content';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Image from 'next/image';
+import { cn } from '@/lib/utils';
 
 export default function Header() {
   const { language } = useLanguage();
   const content = commonContent[language];
   const [isSheetOpen, setIsSheetOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState('home');
 
   const navItems = [
-    { href: '#home', label: content.nav.home },
-    { href: '#about', label: content.nav.about },
-    { href: '#campaigns', label: content.nav.campaigns },
-    { href: '#donate', label: content.nav.donate },
-    { href: '#contact', label: content.nav.contact },
-    { href: '#faq', label: content.nav.faq },
+    { href: '#home', label: content.nav.home, id: 'home' },
+    { href: '#features', label: commonContent[language].nav.features, id: 'features' },
+    { href: '#about', label: content.nav.about, id: 'about' },
+    { href: '#campaigns', label: content.nav.campaigns, id: 'campaigns' },
+    { href: '#donate', label: content.nav.donate, id: 'donate' },
+    { href: '#contact', label: content.nav.contact, id: 'contact' },
+    { href: '#faq', label: content.nav.faq, id: 'faq' },
   ];
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveSection(entry.target.id);
+          }
+        });
+      },
+      { rootMargin: '-20% 0px -80% 0px' }
+    );
+
+    const sections = navItems.map(item => document.getElementById(item.id)).filter(Boolean);
+    sections.forEach((section) => section && observer.observe(section));
+
+    return () => {
+      sections.forEach((section) => section && observer.unobserve(section));
+    };
+  }, [navItems]);
+
 
   const closeSheet = () => setIsSheetOpen(false);
 
@@ -44,7 +68,11 @@ export default function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className="font-bold text-foreground/80 transition-colors hover:text-primary whitespace-nowrap"
+              data-active={activeSection === item.id}
+              className={cn(
+                "font-bold text-foreground/80 transition-colors hover:text-primary whitespace-nowrap",
+                "data-[active=true]:text-primary data-[active=true]:underline data-[active=true]:underline-offset-4"
+                )}
             >
               {item.label}
             </Link>
@@ -72,7 +100,11 @@ export default function Header() {
                       key={item.href}
                       href={item.href}
                       onClick={closeSheet}
-                      className="text-xl font-bold text-foreground/80 transition-colors hover:text-primary"
+                      data-active={activeSection === item.id}
+                      className={cn(
+                        "text-xl font-bold text-foreground/80 transition-colors hover:text-primary",
+                        "data-[active=true]:text-primary data-[active=true]:underline data-[active=true]:underline-offset-4"
+                        )}
                     >
                       {item.label}
                     </Link>

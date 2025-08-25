@@ -7,6 +7,7 @@ export const commonContent = {
     rightsReserved: "All rights reserved",
     nav: {
       home: "Home",
+      features: "Features",
       about: "About Us",
       campaigns: "Campaigns",
       donate: "Donate Us",
@@ -21,6 +22,7 @@ export const commonContent = {
     rightsReserved: "सभी अधिकार सुरक्षित",
     nav: {
       home: "होम",
+      features: "विशेषताएँ",
       about: "हमारे बारे में",
       campaigns: "अभियान",
       donate: "दान करें",

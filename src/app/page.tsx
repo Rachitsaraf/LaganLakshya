@@ -29,7 +29,7 @@ const InfoCard = ({ icon, title, children }: { icon: React.ReactNode, title: str
 const Section = ({ id, children, className }: { id: string, children: React.ReactNode, className?: string }) => (
   <motion.section
     id={id}
-    className={`w-full py-12 md:py-16 ${className}`}
+    className={`w-full py-12 md:py-16 scroll-mt-20 ${className}`}
     initial={{ opacity: 0, y: 50 }}
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once: true, amount: 0.2 }}
@@ -84,7 +84,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center">
-      <Section id="home" className="!p-0">
+      <Section id="home" className="!p-0 !scroll-mt-0">
         <div className="relative h-[60vh] min-h-[400px] w-full">
             <Image
               key="v4"
@@ -145,10 +145,11 @@ export default function Home() {
                 key={index}
                 initial={{ opacity: 0, y: 50 }}
                 whileInView={{ opacity: 1, y: 0 }}
+                whileHover={{ scale: 1.05 }}
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
               >
-                <Card className="flex flex-col items-center text-center p-6 h-full transition-transform duration-300 hover:scale-105 hover:shadow-xl hover:shadow-primary/10">
+                <Card className="flex flex-col items-center text-center p-6 h-full transition-shadow duration-300 hover:shadow-xl hover:shadow-primary/10">
                   <CardHeader>
                     {feature.icon}
                     <CardTitle className="mt-5 text-2xl font-semibold">{feature.title}</CardTitle>
@@ -268,17 +269,20 @@ export default function Home() {
                 key={index}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
+                whileHover={{ scale: 1.1, zIndex: 10 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="relative h-20 w-48"
               >
-                <Image
-                  src={partner.logoUrl}
-                  alt={`${partner.name} logo`}
-                  data-ai-hint={partner.hint}
-                  fill
-                  className="object-contain"
-                />
+                <div className="relative h-full w-full grayscale transition-all duration-300 hover:grayscale-0">
+                  <Image
+                    src={partner.logoUrl}
+                    alt={`${partner.name} logo`}
+                    data-ai-hint={partner.hint}
+                    fill
+                    className="object-contain"
+                  />
+                </div>
               </motion.div>
             ))}
           </div>
