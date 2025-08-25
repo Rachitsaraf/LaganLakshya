@@ -510,7 +510,7 @@ export default function Home() {
             <Accordion type="single" collapsible className="w-full">
                 {faq.questions.map((item, index) => (
                     <AccordionItem value={`item-${index}`} key={index}>
-                        <AccordionTrigger className="text-lg text-left">{`${index + 1}. ${item.question}`}</AccordionTrigger>
+                        <AccordionTrigger className="text-lg text-left font-bold text-foreground">{`${index + 1}. ${item.question}`}</AccordionTrigger>
                         <AccordionContent className="text-base text-muted-foreground pl-6">
                             {item.answer}
                         </AccordionContent>
