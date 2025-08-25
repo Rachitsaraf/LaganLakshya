@@ -300,10 +300,10 @@ export default function Home() {
       
           <div className="space-y-12">
             <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
+              initial={{ opacity: 0, scale: 0.5 }}
               whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.7 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.5, delay: 0.1 }}
             >
               <Card className="bg-card/80 backdrop-blur-sm shadow-lg hover:shadow-primary/20 transition-shadow duration-300">
                 <CardHeader>
@@ -330,9 +330,9 @@ export default function Home() {
       
             <div className="grid grid-cols-1 md:grid-cols-1 gap-10 justify-center">
                <motion.div
-                initial={{ opacity: 0, scale: 0.9 }}
+                initial={{ opacity: 0, scale: 0.5 }}
                 whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true, amount: 0.5 }}
+                viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
                 className="md:col-span-1"
               >
@@ -343,10 +343,10 @@ export default function Home() {
             </div>
       
             <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
+              initial={{ opacity: 0, scale: 0.5 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.6 }}
+              transition={{ duration: 0.5, delay: 0.3 }}
             >
               <InfoCard icon={<BadgeCheck className="h-8 w-8 text-primary" />} title={about.objectives.title}>
                 <ul className="space-y-3 text-lg text-card-foreground list-disc pl-5">
@@ -359,20 +359,20 @@ export default function Home() {
       
             <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
               <motion.div
-                initial={{ opacity: 0, scale: 0.9 }}
+                initial={{ opacity: 0, scale: 0.5 }}
                 whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true, amount: 0.5 }}
-                transition={{ duration: 0.7 }}
+                viewport={{ once: true, amount: 0.3 }}
+                transition={{ duration: 0.5, delay: 0.4 }}
               >
                 <InfoCard icon={<Shield className="h-8 w-8 text-green-500" />} title={about.strengths.title}>
                   <p className="text-lg text-card-foreground">{about.strengths.content}</p>
                 </InfoCard>
               </motion.div>
               <motion.div
-                initial={{ opacity: 0, scale: 0.9 }}
+                initial={{ opacity: 0, scale: 0.5 }}
                 whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true, amount: 0.5 }}
-                transition={{ duration: 0.7 }}
+                viewport={{ once: true, amount: 0.3 }}
+                transition={{ duration: 0.5, delay: 0.5 }}
               >
                 <InfoCard icon={<Shield className="h-8 w-8 text-red-500" />} title={about.challenges.title}>
                   <p className="text-lg text-card-foreground">{about.challenges.content}</p>
@@ -519,6 +519,8 @@ export default function Home() {
 }
 
     
+    
+
     
 
     
