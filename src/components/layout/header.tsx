@@ -57,7 +57,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-20 max-w-screen-2xl items-center">
-        <div className="flex items-center flex-shrink-0">
+        <div className="flex-shrink-0">
             <Link href="/" className="mr-6 flex items-center space-x-3">
               <Image src="/icon.jpg" alt="LaganLakshya Logo" width={50} height={50} className="h-12 w-12 rounded-md" />
               <span className="font-bold text-xl sm:inline-block">
@@ -124,3 +124,5 @@ export default function Header() {
     </header>
   );
 }
+
+    

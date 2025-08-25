@@ -308,50 +308,6 @@ export default function Home() {
         </div>
       </Section>
       <Separator />
-      
-      <Section id="group-visits" className="bg-background">
-        <div className="container mx-auto px-4 flex flex-col items-center">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline text-primary">
-              {home.groupVisits.title}
-            </h2>
-            <p className="mx-auto mt-4 max-w-3xl text-xl text-muted-foreground">
-              {home.groupVisits.subtitle}
-            </p>
-          </div>
-          <Carousel
-            opts={{
-              align: "start",
-              loop: true,
-            }}
-            className="w-full max-w-sm sm:max-w-xl md:max-w-3xl lg:max-w-5xl"
-          >
-            <CarouselContent>
-              {home.groupVisits.items.map((item, index) => (
-                <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-                  <div className="p-1">
-                    <Card className="overflow-hidden">
-                      <CardContent className="flex aspect-[4/3] items-center justify-center p-0">
-                        <Image
-                          src={item.imageUrl}
-                          alt={item.title}
-                          data-ai-hint="community group visit"
-                          width={400}
-                          height={300}
-                          className="w-full h-full object-cover"
-                        />
-                      </CardContent>
-                    </Card>
-                  </div>
-                </CarouselItem>
-              ))}
-            </CarouselContent>
-            <CarouselPrevious />
-            <CarouselNext />
-          </Carousel>
-        </div>
-      </Section>
-      <Separator />
 
       <Section id="donate">
         <div className="container mx-auto px-4 flex flex-col items-center">
@@ -440,7 +396,7 @@ export default function Home() {
       </Section>
       <Separator />
 
-      <Section id="contact" className="bg-card/50">
+      <Section id="contact" className="bg-background">
         <div className="container mx-auto max-w-6xl py-12 px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
                 <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
@@ -505,7 +461,7 @@ export default function Home() {
       </Section>
       <Separator />
       
-      <Section id="faq">
+      <Section id="faq" className="bg-card/50">
         <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
                 <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
@@ -529,7 +485,7 @@ export default function Home() {
       </Section>
       <Separator />
       
-      <Section id="partners">
+      <Section id="partners" className="bg-background">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline text-primary">
@@ -567,3 +523,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
