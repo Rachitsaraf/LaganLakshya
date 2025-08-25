@@ -272,9 +272,9 @@ export default function Home() {
                 whileHover={{ scale: 1.1, zIndex: 10 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="relative h-20 w-48"
+                className="relative"
               >
-                <div className="relative h-full w-full transition-all duration-300">
+                <div className="relative h-20 w-48 transition-all duration-300">
                   <Image
                     src={partner.logoUrl}
                     alt={`${partner.name} logo`}
@@ -300,8 +300,8 @@ export default function Home() {
       
           <div className="space-y-12">
             <motion.div
-              initial={{ opacity: 0, x: -50 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.7 }}
             >
@@ -343,8 +343,8 @@ export default function Home() {
             </div>
       
             <motion.div
-              initial={{ opacity: 0, y: 50 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.6 }}
             >
@@ -359,8 +359,8 @@ export default function Home() {
       
             <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
               <motion.div
-                initial={{ opacity: 0, x: -50 }}
-                whileInView={{ opacity: 1, x: 0 }}
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true, amount: 0.5 }}
                 transition={{ duration: 0.7 }}
               >
@@ -369,8 +369,8 @@ export default function Home() {
                 </InfoCard>
               </motion.div>
               <motion.div
-                initial={{ opacity: 0, x: 50 }}
-                whileInView={{ opacity: 1, x: 0 }}
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true, amount: 0.5 }}
                 transition={{ duration: 0.7 }}
               >
