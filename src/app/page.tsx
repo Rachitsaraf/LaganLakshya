@@ -77,6 +77,7 @@ export default function Home() {
     { name: 'ICICI Bank', logoUrl: 'https://placehold.co/200x60.png', hint: 'ICICI Bank logo' },
     { name: 'HDFC Bank', logoUrl: 'https://placehold.co/200x60.png', hint: 'HDFC Bank logo' },
     { name: 'YES Bank', logoUrl: 'https://placehold.co/200x60.png', hint: 'YES Bank logo' },
+    { name: 'LIC', logoUrl: 'https://placehold.co/200x60.png', hint: 'LIC logo' },
   ];
 
   return (
@@ -84,7 +85,7 @@ export default function Home() {
       <Section id="home" className="!p-0">
         <div className="relative h-[60vh] min-h-[400px] w-full">
             <Image
-              key="v3"
+              key="v4"
               src="/hero/hero-image.jpg?v=4"
               alt="Lagan Lakshya organization members group photo with community members"
               data-ai-hint="community social work"
@@ -322,7 +323,7 @@ export default function Home() {
               </Card>
             </motion.div>
       
-            <div className="grid grid-cols-1 md:grid-cols-1 gap-10">
+            <div className="grid grid-cols-1 md:grid-cols-1 gap-10 justify-center">
               <motion.div
                 initial={{ opacity: 0, scale: 0.9 }}
                 whileInView={{ opacity: 1, scale: 1 }}
@@ -380,6 +381,11 @@ export default function Home() {
 
       <Section id="donate">
         <div className="container mx-auto px-4 flex flex-col items-center">
+            <div className="text-center mb-12">
+                <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
+                  {donate.title}
+                </h1>
+            </div>
             <Card className="w-full max-w-md shadow-xl">
               <CardHeader className="text-center">
                 <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 mb-4">
@@ -506,7 +512,3 @@ export default function Home() {
     </div>
   );
 }
-
-    
-
-    
