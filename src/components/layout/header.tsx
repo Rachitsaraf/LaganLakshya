@@ -28,6 +28,7 @@ export default function Header() {
     { href: '#donate', label: content.nav.donate, id: 'donate' },
     { href: '#contact', label: content.nav.contact, id: 'contact' },
     { href: '#faq', label: content.nav.faq, id: 'faq' },
+    { href: '#partners', label: commonContent[language].nav.partners, id: 'partners' },
   ];
 
   useEffect(() => {

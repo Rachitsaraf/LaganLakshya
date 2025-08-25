@@ -298,43 +298,6 @@ export default function Home() {
       </Section>
       <Separator />
 
-      <Section id="partners">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline text-primary">
-              {home.partners.title}
-            </h2>
-            <p className="mx-auto mt-4 max-w-3xl text-xl text-muted-foreground">
-              {home.partners.subtitle}
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12">
-            {partners.map((partner, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                whileHover={{ scale: 1.1, zIndex: 10 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="relative"
-              >
-                <div className="relative h-20 w-36 transition-all duration-300">
-                  <Image
-                    src={partner.logoUrl}
-                    alt={`${partner.name} logo`}
-                    data-ai-hint={partner.hint}
-                    fill
-                    className="object-contain"
-                  />
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </Section>
-      <Separator />
-
       <Section id="about" className="bg-card/50">
         <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
@@ -564,6 +527,43 @@ export default function Home() {
             </Accordion>
         </div>
       </Section>
+      <Separator />
+      
+      <Section id="partners">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline text-primary">
+              {home.partners.title}
+            </h2>
+            <p className="mx-auto mt-4 max-w-3xl text-xl text-muted-foreground">
+              {home.partners.subtitle}
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12">
+            {partners.map((partner, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                whileHover={{ scale: 1.1, zIndex: 10 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                className="relative"
+              >
+                <div className="relative h-20 w-36 transition-all duration-300">
+                  <Image
+                    src={partner.logoUrl}
+                    alt={`${partner.name} logo`}
+                    data-ai-hint={partner.hint}
+                    fill
+                    className="object-contain"
+                  />
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </Section>
     </div>
   );
 }
@@ -578,3 +578,4 @@ export default function Home() {
     
 
     
+

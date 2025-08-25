@@ -14,6 +14,7 @@ export const commonContent = {
       donate: "Donate Us",
       contact: "Contact",
       faq: "FAQ",
+      partners: "Our Partners",
     },
   },
   hi: {
@@ -30,6 +31,7 @@ export const commonContent = {
       donate: "दान करें",
       contact: "संपर्क",
       faq: "सामान्य प्रश्न",
+      partners: "हमारे भागीदार",
     },
   },
 };
