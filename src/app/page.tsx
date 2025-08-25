@@ -317,7 +317,7 @@ export default function Home() {
               </Card>
             </motion.div>
       
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <div className="grid grid-cols-1 md:grid-cols-1 gap-10">
               <motion.div
                 initial={{ opacity: 0, scale: 0.9 }}
                 whileInView={{ opacity: 1, scale: 1 }}
@@ -326,16 +326,6 @@ export default function Home() {
               >
                 <InfoCard icon={<Rocket className="h-8 w-8 text-primary" />} title={about.mission.title}>
                   <p className="text-lg text-card-foreground">{about.mission.content}</p>
-                </InfoCard>
-              </motion.div>
-              <motion.div
-                 initial={{ opacity: 0, scale: 0.9 }}
-                 whileInView={{ opacity: 1, scale: 1 }}
-                 viewport={{ once: true, amount: 0.5 }}
-                 transition={{ duration: 0.5, delay: 0.4 }}
-              >
-                <InfoCard icon={<Goal className="h-8 w-8 text-primary" />} title={about.vision.title}>
-                  <p className="text-lg text-card-foreground">{about.vision.content}</p>
                 </InfoCard>
               </motion.div>
             </div>

@@ -159,10 +159,6 @@ export const aboutContent = {
       title: "Our Mission",
       content: "To empower individuals and communities through sustainable social welfare programs, educational initiatives, and fostering a sense of social responsibility.",
     },
-    vision: {
-      title: "Our Vision",
-      content: "We envision a self-reliant and equitable society where every individual has the opportunity to achieve their full potential and live with dignity.",
-    },
     objectives: {
       title: "Objectives",
       items: [
@@ -197,10 +193,6 @@ export const aboutContent = {
     mission: {
       title: "हमारा ध्येय",
       content: "स्थायी सामाजिक कल्याण कार्यक्रमों, शैक्षिक पहलों के माध्यम से व्यक्तियों और समुदायों को सशक्त बनाना और सामाजिक जिम्मेदारी की भावना को बढ़ावा देना।",
-    },
-    vision: {
-      title: "हमारी दृष्टि",
-      content: "हम एक आत्मनिर्भर और न्यायसंगत समाज की कल्पना करते हैं जहां प्रत्येक व्यक्ति को अपनी पूरी क्षमता हासिल करने और सम्मान के साथ जीने का अवसर मिले।",
     },
     objectives: {
       title: "उद्देश्य",
