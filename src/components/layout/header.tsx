@@ -44,7 +44,7 @@ export default function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className="transition-colors hover:text-primary whitespace-nowrap"
+              className="font-bold text-foreground/80 transition-colors hover:text-primary whitespace-nowrap"
             >
               {item.label}
             </Link>
@@ -72,7 +72,7 @@ export default function Header() {
                       key={item.href}
                       href={item.href}
                       onClick={closeSheet}
-                      className="text-xl font-medium transition-colors hover:text-primary"
+                      className="text-xl font-bold text-foreground/80 transition-colors hover:text-primary"
                     >
                       {item.label}
                     </Link>
