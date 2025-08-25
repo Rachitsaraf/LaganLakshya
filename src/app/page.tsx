@@ -78,7 +78,7 @@ export default function Home() {
     { name: 'HDFC Bank', logoUrl: '/logos/hdfc-bank.jpg', hint: 'HDFC Bank logo' },
     { name: 'YES Bank', logoUrl: '/logos/yes-bank.jpg', hint: 'YES Bank logo' },
     { name: 'LIC', logoUrl: '/logos/lic.jpg', hint: 'LIC logo' },
-    { name: 'DAY-NULM', logoUrl: '/logos/day-nulm-logo.jpg', hint: 'DAY-NULM logo' },
+    { name: 'DAY-NULM', logoUrl: '/logos/day-nulm.jpg', hint: 'DAY-NULM logo' },
   ];
 
   return (
