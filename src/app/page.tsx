@@ -503,7 +503,7 @@ export default function Home() {
                 <div className="space-y-8 flex flex-col md:col-span-2 h-full">
                     <div className="flex-grow h-full">
                         <Image 
-                            src="/contact/contact-image.jpg"
+                            src="/contact/contact-image.jpg?v=2"
                             alt="Contact us"
                             data-ai-hint="map location"
                             width={600}
