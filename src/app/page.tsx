@@ -79,7 +79,7 @@ export default function Home() {
     { name: 'YES Bank', logoUrl: '/logos/yes-bank.jpg', hint: 'YES Bank logo' },
     { name: 'LIC', logoUrl: '/logos/lic.jpg', hint: 'LIC logo' },
     { name: 'DAY-NULM', logoUrl: '/logos/day-nulm.jpg', hint: 'DAY-NULM logo' },
-    { name: 'New Partner', logoUrl: 'https://placehold.co/160x48.png', hint: 'partner logo' },
+    { name: 'New Partner', logoUrl: '/logos/new-partner-logo.jpg', hint: 'partner logo' },
   ];
 
   return (
