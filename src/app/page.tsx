@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowRight, BookOpen, HeartHandshake, Users, Mail, MapPin, Phone, Target, Rocket, Goal, BadgeCheck, Shield, HelpCircle, Megaphone, HeartPulse, Building, Handshake, Heart } from 'lucide-react';
+import { ArrowRight, BookOpen, HeartHandshake, Users, Mail, MapPin, Phone, Rocket, BadgeCheck, Shield, Building, Handshake, Heart, HeartPulse } from 'lucide-react';
 import { useLanguage } from '@/contexts/language-provider';
 import { homeContent, commonContent, aboutContent, contactContent, faqContent, donateContent } from '@/lib/content';
 import Image from 'next/image';
@@ -74,9 +74,9 @@ export default function Home() {
   ];
 
   const partners = [
-    { name: 'ICICI Bank' },
-    { name: 'HDFC Bank' },
-    { name: 'YES Bank' },
+    { name: 'ICICI Bank', logoUrl: 'https://placehold.co/200x60.png', hint: 'ICICI Bank logo' },
+    { name: 'HDFC Bank', logoUrl: 'https://placehold.co/200x60.png', hint: 'HDFC Bank logo' },
+    { name: 'YES Bank', logoUrl: 'https://placehold.co/200x60.png', hint: 'YES Bank logo' },
   ];
 
   return (
@@ -85,7 +85,7 @@ export default function Home() {
         <div className="relative h-[60vh] min-h-[400px] w-full">
             <Image
               key="v3"
-              src="/hero/hero-image.jpg?v=3"
+              src="/hero/hero-image.jpg?v=4"
               alt="Lagan Lakshya organization members group photo with community members"
               data-ai-hint="community social work"
               fill
@@ -269,9 +269,14 @@ export default function Home() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
               >
-                <div className="text-2xl font-semibold text-muted-foreground tracking-wider">
-                  {partner.name}
-                </div>
+                <Image
+                  src={partner.logoUrl}
+                  alt={`${partner.name} logo`}
+                  data-ai-hint={partner.hint}
+                  width={160}
+                  height={48}
+                  className="h-12 w-auto object-contain"
+                />
               </motion.div>
             ))}
           </div>
@@ -323,6 +328,7 @@ export default function Home() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true, amount: 0.5 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
+                className="md:col-span-1"
               >
                 <InfoCard icon={<Rocket className="h-8 w-8 text-primary" />} title={about.mission.title}>
                   <p className="text-lg text-card-foreground">{about.mission.content}</p>
@@ -500,5 +506,7 @@ export default function Home() {
     </div>
   );
 }
+
+    
 
     
