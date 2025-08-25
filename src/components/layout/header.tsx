@@ -55,7 +55,7 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-20 max-w-screen-2xl items-center">
+      <div className="container flex h-20 max-w-screen-2xl items-center justify-between">
         <div className="flex items-center">
             <Link href="/" className="mr-6 flex items-center space-x-3">
               <Image src="/icon.jpg" alt="LaganLakshya Logo" width={50} height={50} className="h-12 w-12 rounded-md" />
@@ -64,21 +64,23 @@ export default function Header() {
               </span>
             </Link>
         </div>
-        <nav className="hidden gap-6 text-lg font-medium md:flex flex-1 justify-center">
-          {navItems.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              data-active={activeSection === item.id}
-              className={cn(
-                "font-bold text-foreground/80 transition-colors hover:text-primary whitespace-nowrap",
-                "data-[active=true]:text-primary data-[active=true]:underline data-[active=true]:underline-offset-4"
-                )}
-            >
-              {item.label}
-            </Link>
-          ))}
-        </nav>
+        <div className="flex-1 flex justify-center md:justify-center">
+          <nav className="hidden gap-6 text-lg font-medium md:flex">
+            {navItems.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                data-active={activeSection === item.id}
+                className={cn(
+                  "font-bold text-foreground/80 transition-colors hover:text-primary whitespace-nowrap",
+                  "data-[active=true]:text-primary data-[active=true]:underline data-[active=true]:underline-offset-4"
+                  )}
+              >
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+        </div>
         <div className="flex items-center justify-end space-x-2">
           <LanguageToggle />
           <ThemeToggle />
