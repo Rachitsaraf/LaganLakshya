@@ -275,9 +275,9 @@ export default function Home() {
                   src={partner.logoUrl}
                   alt={`${partner.name} logo`}
                   data-ai-hint={partner.hint}
-                  width={160}
-                  height={48}
-                  className="h-12 w-auto object-contain"
+                  width={200}
+                  height={60}
+                  className="h-16 w-auto object-contain"
                 />
               </motion.div>
             ))}
