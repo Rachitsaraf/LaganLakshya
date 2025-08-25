@@ -79,6 +79,7 @@ export default function Home() {
     { name: 'YES Bank', logoUrl: '/logos/yes-bank.jpg', hint: 'YES Bank logo' },
     { name: 'LIC', logoUrl: '/logos/lic.jpg', hint: 'LIC logo' },
     { name: 'DAY-NULM', logoUrl: '/logos/day-nulm.jpg', hint: 'DAY-NULM logo' },
+    { name: 'New Partner', logoUrl: 'https://placehold.co/160x48.png', hint: 'partner logo' },
   ];
 
   return (
@@ -131,7 +132,7 @@ export default function Home() {
       <Section id="features">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline">
+            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline text-center">
               {home.features.title}
             </h2>
             <p className="mx-auto mt-4 max-w-3xl text-xl text-muted-foreground">
@@ -166,7 +167,7 @@ export default function Home() {
       <Section id="campaigns" className="bg-card/50">
         <div className="container mx-auto px-4 flex flex-col items-center">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline">
+            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline text-center">
               {home.campaigns.title}
             </h2>
             <p className="mx-auto mt-4 max-w-3xl text-xl text-muted-foreground">
@@ -210,7 +211,7 @@ export default function Home() {
       <Section id="group-visits" className="bg-background">
         <div className="container mx-auto px-4 flex flex-col items-center">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline">
+            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline text-center">
               {home.groupVisits.title}
             </h2>
             <p className="mx-auto mt-4 max-w-3xl text-xl text-muted-foreground">
@@ -254,7 +255,7 @@ export default function Home() {
       <Section id="partners">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline">
+            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline text-center">
               {home.partners.title}
             </h2>
             <p className="mx-auto mt-4 max-w-3xl text-xl text-muted-foreground">
@@ -288,7 +289,7 @@ export default function Home() {
       <Section id="about" className="bg-card/50">
         <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
+            <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl text-center">
               {about.title}
             </h1>
           </div>
@@ -382,7 +383,7 @@ export default function Home() {
       <Section id="donate">
         <div className="container mx-auto px-4 flex flex-col items-center">
             <div className="text-center mb-12">
-                <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
+                <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl text-center">
                   {donate.title}
                 </h1>
             </div>
@@ -425,7 +426,7 @@ export default function Home() {
       <Section id="contact" className="bg-card/50">
         <div className="container mx-auto max-w-6xl py-12 px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-                <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
+                <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl text-center">
                   {contact.title}
                 </h1>
                 <p className="mt-4 max-w-2xl mx-auto text-xl text-muted-foreground">
@@ -490,7 +491,7 @@ export default function Home() {
       <Section id="faq">
         <div className="container mx-auto max-w-5xl py-12 px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-                <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl">
+                <h1 className="text-4xl font-extrabold tracking-tight font-headline text-primary sm:text-5xl md:text-6xl text-center">
                     {faq.title}
                 </h1>
                 <p className="mt-4 max-w-2xl mx-auto text-xl text-muted-foreground">
@@ -514,4 +515,6 @@ export default function Home() {
 }
 
     
+    
+
     
