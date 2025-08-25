@@ -74,10 +74,10 @@ export default function Home() {
   ];
 
   const partners = [
-    { name: 'ICICI Bank', logoUrl: '/logos/icici-bank.png', hint: 'ICICI Bank logo' },
-    { name: 'HDFC Bank', logoUrl: '/logos/hdfc-bank.png', hint: 'HDFC Bank logo' },
-    { name: 'YES Bank', logoUrl: '/logos/yes-bank.png', hint: 'YES Bank logo' },
-    { name: 'LIC', logoUrl: '/logos/lic.png', hint: 'LIC logo' },
+    { name: 'ICICI Bank', logoUrl: '/logos/icici-bank.jpg', hint: 'ICICI Bank logo' },
+    { name: 'HDFC Bank', logoUrl: '/logos/hdfc-bank.jpg', hint: 'HDFC Bank logo' },
+    { name: 'YES Bank', logoUrl: '/logos/yes-bank.jpg', hint: 'YES Bank logo' },
+    { name: 'LIC', logoUrl: '/logos/lic.jpg', hint: 'LIC logo' },
   ];
 
   return (
