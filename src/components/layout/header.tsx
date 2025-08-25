@@ -24,8 +24,8 @@ export default function Header() {
     { href: '#features', label: commonContent[language].nav.features, id: 'features' },
     { href: '#about', label: content.nav.about, id: 'about' },
     { href: '#campaigns', label: content.nav.campaigns, id: 'campaigns' },
-    { href: '#team', label: content.nav.team, id: 'team' },
     { href: '#donate', label: content.nav.donate, id: 'donate' },
+    { href: '#team', label: content.nav.team, id: 'team' },
     { href: '#contact', label: content.nav.contact, id: 'contact' },
     { href: '#faq', label: content.nav.faq, id: 'faq' },
     { href: '#partners', label: commonContent[language].nav.partners, id: 'partners' },
@@ -124,3 +124,5 @@ export default function Header() {
     </header>
   );
 }
+
+    
