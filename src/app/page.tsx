@@ -5,9 +5,9 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { ArrowRight, BookOpen, HeartHandshake, Users, Mail, MapPin, Phone, Target, Rocket, Goal, BadgeCheck, Shield, HelpCircle, Megaphone, HeartPulse, Building, Handshake } from 'lucide-react';
+import { ArrowRight, BookOpen, HeartHandshake, Users, Mail, MapPin, Phone, Target, Rocket, Goal, BadgeCheck, Shield, HelpCircle, Megaphone, HeartPulse, Building, Handshake, Heart } from 'lucide-react';
 import { useLanguage } from '@/contexts/language-provider';
-import { homeContent, commonContent, aboutContent, contactContent, faqContent } from '@/lib/content';
+import { homeContent, commonContent, aboutContent, contactContent, faqContent, donateContent } from '@/lib/content';
 import Image from 'next/image';
 import { ContactForm } from '@/components/contact-form';
 import { motion } from 'framer-motion';
@@ -47,6 +47,8 @@ export default function Home() {
   const about = aboutContent[language];
   const contact = contactContent[language];
   const faq = faqContent[language];
+  const donate = donateContent[language];
+
 
   const features = [
     {
@@ -82,8 +84,9 @@ export default function Home() {
       <Section id="home" className="!p-0">
         <div className="relative h-[60vh] min-h-[400px] w-full">
             <Image
+              key="v3"
               src="/hero/hero-image.jpg?v=3"
-              alt="Lagan Lakshya organization members group photo"
+              alt="Lagan Lakshya organization members group photo with community members"
               data-ai-hint="community social work"
               fill
               className="object-cover"
@@ -375,6 +378,44 @@ export default function Home() {
               </motion.div>
             </div>
           </div>
+        </div>
+      </Section>
+      <Separator />
+
+      <Section id="donate">
+        <div className="container mx-auto px-4 flex flex-col items-center">
+            <Card className="w-full max-w-md shadow-xl">
+              <CardHeader>
+                <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 mb-4">
+                  <Heart className="h-10 w-10 text-primary" />
+                </div>
+                <CardTitle className="text-3xl font-extrabold tracking-tight font-headline text-primary sm:text-4xl text-center">
+                  {donate.title}
+                </CardTitle>
+                <CardDescription className="mt-2 text-lg text-muted-foreground text-center">
+                  {donate.subtitle}
+                </CardDescription>
+              </CardHeader>
+              <CardContent className="flex flex-col items-center space-y-6">
+                <div className="w-full max-w-xs p-4 border-2 border-dashed rounded-lg border-primary/50">
+                  <Image
+                    src="/qr-code.jpg"
+                    alt="Donation QR Code"
+                    width={400}
+                    height={400}
+                    className="rounded-md"
+                  />
+                </div>
+                <div className="text-center">
+                  <p className="font-semibold text-xl">{donate.merchantName.title}</p>
+                  <p className="text-lg text-muted-foreground">{donate.merchantName.name}</p>
+                </div>
+                <div className="text-center">
+                  <p className="font-semibold text-xl">{donate.mobileNumber.title}</p>
+                  <p className="text-lg text-muted-foreground">{donate.mobileNumber.number}</p>
+                </div>
+              </CardContent>
+            </Card>
         </div>
       </Section>
       <Separator />
