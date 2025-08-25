@@ -78,6 +78,7 @@ export default function Home() {
     { name: 'HDFC Bank', logoUrl: '/logos/hdfc-bank.jpg', hint: 'HDFC Bank logo' },
     { name: 'YES Bank', logoUrl: '/logos/yes-bank.jpg', hint: 'YES Bank logo' },
     { name: 'LIC', logoUrl: '/logos/lic.jpg', hint: 'LIC logo' },
+    { name: 'DAY-NULM', logoUrl: '/logos/day-nulm.jpg', hint: 'DAY-NULM logo' },
   ];
 
   return (
@@ -129,7 +130,7 @@ export default function Home() {
 
       <Section id="features">
         <div className="container mx-auto px-4">
-          <div className="mb-12 text-center">
+          <div className="text-center mb-12">
             <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline">
               {home.features.title}
             </h2>
@@ -164,7 +165,7 @@ export default function Home() {
 
       <Section id="campaigns" className="bg-card/50">
         <div className="container mx-auto px-4 flex flex-col items-center">
-          <div className="mb-12 text-center">
+          <div className="text-center mb-12">
             <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline">
               {home.campaigns.title}
             </h2>
@@ -208,7 +209,7 @@ export default function Home() {
       
       <Section id="group-visits" className="bg-background">
         <div className="container mx-auto px-4 flex flex-col items-center">
-          <div className="mb-12 text-center">
+          <div className="text-center mb-12">
             <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline">
               {home.groupVisits.title}
             </h2>
@@ -252,7 +253,7 @@ export default function Home() {
 
       <Section id="partners">
         <div className="container mx-auto px-4">
-          <div className="mb-12 text-center">
+          <div className="text-center mb-12">
             <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline">
               {home.partners.title}
             </h2>
